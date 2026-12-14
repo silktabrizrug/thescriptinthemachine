@@ -238,3 +238,11 @@ button.sq:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 #grid.seq-on .sq.show.noimg:not(.here) { background: color-mix(in srgb, var(--ink) 40%, var(--bg)); }
 #grid .sq.here { outline: 2px solid var(--ink); outline-offset: -2px; z-index: 1; }
 #grid .sq.show.has-img { color: transparent; }
+
+/* the info square: a tofu box holding a question mark, the glyph a computer shows for a character it cannot draw */
+.qbox {
+  width: calc(30px * var(--s)); height: calc(38px * var(--s));
+  border: 1.5px solid currentColor;
+  display: flex; align-items: center; justify-content: center;
+  font-size: calc(20px * var(--s)); line-height: 1;
+}

@@ -40,7 +40,7 @@
   const squares = new Map(); let n = 1, bracketEl;
   for (let i = 0; i < SLOTS; i++) {
     let el;
-    if (i === SLOTS - 1) { el = document.createElement('button'); el.className = 'sq bracket'; el.dataset.n = 'info'; el.textContent = '[ ]'; el.setAttribute('aria-label', 'How to read this index'); bracketEl = el; }
+    if (i === SLOTS - 1) { el = document.createElement('button'); el.className = 'sq bracket'; el.dataset.n = 'info'; el.innerHTML = '<span class="qbox" aria-hidden="true">?</span>'; el.setAttribute('aria-label', 'How to read this index'); bracketEl = el; }
     else if (blanks.has(i) || n > cards.length) { el = document.createElement('div'); el.className = 'sq'; }
     else {
       const c = byN.get(n);
@@ -131,7 +131,7 @@
     cardEl.innerHTML = `
       <button class="close" data-close>Close</button>
       <div class="info-body">
-        <header><h2>How to read this index</h2><div class="tofu" aria-hidden="true">[&nbsp;]</div></header>
+        <header><h2>How to read this index</h2><div class="tofu" aria-hidden="true">?</div></header>
         ${INFO.statement.map(p => `<p class="statement">${esc(p)}</p>`).join('')}
         <dl>${INFO.rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
         <div class="arrows"><button class="arrow" data-step="-1" aria-label="Last card">${arrow(-1)}</button><button class="arrow" data-step="1" aria-label="First card">${arrow(1)}</button></div>
