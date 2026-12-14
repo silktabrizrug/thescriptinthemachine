@@ -17,7 +17,7 @@
     let cell = W < 900 ? Math.floor(W / 7) : Math.min(108, (W - 32) / 16, (H - 32) / (8 + 60 / 108));
     document.documentElement.style.setProperty('--cell', Math.max(48, cell) + 'px');
   }
-  fit(); addEventListener('resize', fit);
+  fit(); addEventListener('resize', () => { fit(); if (typeof fitTitle === 'function') fitTitle(); });
 
   /* ---------- title letters ---------- */
   const tg = $('#title-grid');
@@ -88,12 +88,26 @@
       </div>
       <p class="sources">${esc(c.sources || '')}</p>`;
     cardEl.setAttribute('aria-label', 'Card ' + c.code + ', ' + c.title);
+    fitTitle();
+  }
+  // A word too long for the title column shrinks the title rather than breaking mid-word.
+  function fitTitle() {
+    const h = cardEl.querySelector('h2'); if (!h) return;
+    h.style.fontSize = '';
+    let px = parseFloat(getComputedStyle(h).fontSize); const min = px * 0.6;
+    while (h.scrollWidth > h.clientWidth + 1 && px > min) { px -= 1; h.style.fontSize = px + 'px'; }
   }
   function markCardSeq(seq) { cardEl.querySelectorAll('[data-seq]').forEach(b => b.classList.toggle('on', b.dataset.seq === seq)); }
 
   /* ---------- interactions ---------- */
   grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; st.zoom = false; render(); } });
-  grid.addEventListener('pointerleave', () => { st.hover = null; render(); });
+  // Leaving the square and the card together returns the board to neutral; moving from the square into its card keeps it open.
+  const toNeutral = () => { st.hover = null; st.locked = null; st.zoom = false; if (st.seqFromCard) { st.seqLocked = null; st.seqFromCard = false; } render(); };
+  grid.addEventListener('pointerleave', e => {
+    if (shownCard() && cardEl.contains(e.relatedTarget)) { st.locked = shownCard(); st.hover = null; render(); }
+    else toNeutral();
+  });
+  cardEl.addEventListener('pointerleave', e => { if (!grid.contains(e.relatedTarget)) toNeutral(); });
   grid.addEventListener('focusin', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; render(); } });
   grid.addEventListener('focusout', () => { st.hover = null; render(); });
   grid.addEventListener('click', e => {
@@ -106,7 +120,7 @@
   cardEl.addEventListener('click', e => {
     const t = e.target.closest('button, .media'); if (!t) return;
     if (t.matches('.media')) { st.zoom = !st.zoom; }
-    else if (t.dataset.seq) { st.seqLocked = st.seqLocked === t.dataset.seq ? null : t.dataset.seq; }
+    else if (t.dataset.seq) { st.seqLocked = st.seqLocked === t.dataset.seq ? null : t.dataset.seq; st.seqFromCard = !!st.seqLocked; }
     else if (t.dataset.go) { st.locked = +t.dataset.go; st.hover = null; st.zoom = false; }
     else if (t.dataset.step) { const cur = shownCard(); st.locked = ((cur - 1 + +t.dataset.step + cards.length) % cards.length) + 1; st.hover = null; st.zoom = false; }
     else if ('close' in t.dataset) { st.locked = null; st.hover = null; }
@@ -115,7 +129,7 @@
 
   keywords.addEventListener('pointerover', e => { const b = e.target.closest('button'); if (b) { st.seqPreview = b.dataset.seq; render(); } });
   keywords.addEventListener('pointerleave', () => { st.seqPreview = null; render(); });
-  keywords.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.seqLocked = st.seqLocked === b.dataset.seq ? null : b.dataset.seq; render(); });
+  keywords.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.seqFromCard = false; st.seqLocked = st.seqLocked === b.dataset.seq ? null : b.dataset.seq; render(); });
 
   addEventListener('keydown', e => {
     if (e.key === 'Escape') { st.locked = null; st.hover = null; st.seqLocked = null; st.zoom = false; render(); }
