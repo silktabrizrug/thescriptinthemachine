@@ -4,7 +4,7 @@
   "code": "0001",
   "title": "the mechanical turk",
   "part": "The Hand and the Machine",
-  "body": "The Mechanical Turk was a chess-playing machine that appeared to think for itself: a life-size figure in a turban and fur-trimmed robe, dressed as an “oriental sorcerer,” seated at a cabinet of gears. In fact a chess master hidden inside made its moves, working the arm with levers and magnets. Wolfgang von Kempelen built it to impress Empress Maria Theresa and first showed it in Vienna in 1770, less than a century after the city had nearly fallen to an Ottoman siege; its elites now drank Turkish coffee and dressed their servants in Turkish costume. The Turk toured Europe and North America for decades, playing Benjamin Franklin in Paris and Napoleon at Schönbrunn, until a fire destroyed it in Philadelphia in 1854. Kempelen called it a “happy deception,” and in German türken, “to turk,” still means to fake. The orientalist costume, Bernard Geoghegan argues, was the interface: it drew the eye away from the human labour that powered the machine. The name returned in 2005, on a platform built to hide that labour.",
+  "body": "The Mechanical Turk was a chess-playing machine that appeared to think for itself: a life-size figure in a turban and fur-trimmed robe, dressed as an “oriental sorcerer,” seated at a cabinet of gears. In fact a chess master hidden inside made its moves, working the arm with levers and magnets. Wolfgang von Kempelen built it to impress Empress Maria Theresa and first showed it in Vienna in 1770, less than a century after the city had nearly fallen to an Ottoman siege; its elites now drank Turkish coffee and dressed their servants in Turkish costume. The Turk toured Europe and North America for decades, playing Benjamin Franklin in Paris and Napoleon at Schönbrunn, until a fire destroyed it in Philadelphia in 1854. Kempelen called it a “happy deception,” and in German “türken”, “to turk,” still means to fake. The orientalist costume, Bernard Geoghegan argues, was the interface: it drew the eye away from the human labour that powered the machine. The name returned in 2005, on a platform built to hide that labour.",
   "sources": "SOURCES: Crawford, The Atlas of AI (2021), 67–68; Geoghegan, “Orientalism and Informatics” (2020), 47–49, 57; Wikipedia, “Mechanical Turk”; Britannica, “The Mechanical Turk.” READ WITH: Standage, The Turk (2002).",
   "caption": "An engraving from Joseph Friedrich von Racknitz’s 1789 book on the Turk, one of the illustrations in which he showed how he believed a hidden player sat inside the cabinet and worked the figure. Image: Wikimedia Commons, “Racknitz – The Turk 3.”",
   "sequence": [
@@ -27,7 +27,9 @@
   "sequence": [
    "hand"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   4
+  ],
   "image": "images/0002.jpg"
  },
  {
@@ -213,7 +215,7 @@
   "code": "000E",
   "title": "the english beneath the code",
   "part": "The Logic",
-  "body": "The foundations of computing are written in English. ASCII encoded the characters of American English; the keywords of nearly every programming language, library and interface are English words such as if, for and function; proposals to add a script to Unicode must be written in English; and all new code builds on existing code. To build the encodings, languages and algorithms through which every other script is processed, an engineer must first work in English, and the infrastructure takes the shape of those able to make it. In 2012 the programmer and artist Ramsey Nasser released قلب (Qalb, “heart”), a functional programming language written entirely in Arabic, and presented it as an art piece and a provocation: even a complete Arabic language would have to call on English to do anything useful. Nasser built it because the link between code and English “is taken as a given and not discussed.”",
+  "body": "The foundations of computing are written in English. ASCII encoded the characters of American English; the keywords of nearly every programming language, library and interface are English words; proposals to add a script to Unicode must be written in English; and all new code builds on existing code. To build the encodings, languages and algorithms through which every other script is processed, an engineer must first work in English, and the infrastructure takes the shape of those able to make it. In 2012 the programmer and artist Ramsey Nasser released قلب (Qalb, “heart”), a functional programming language written entirely in Arabic, and presented it as an art piece and a provocation: even a complete Arabic language would have to call on English to do anything useful. Nasser built it because the link between code and English “is taken as a given and not discussed.”",
   "sources": "SOURCES: Zaugg (2023), 248–49; Nasser, interview with Rising Voices (2013); The Register (25 Jan 2013); Nasser, قلب (GitHub, 2012). READ WITH: Ali, “A Brief Introduction to Decolonial Computing” (2016); Pater, Caps Lock (2021).",
   "caption": "A sample program in FLOW-MATIC, the English-language code developed by Grace Hopper’s team for the UNIVAC in the 1950s. When colleagues objected that a computer could not understand English, Hopper also wrote the sample in French and German. Image: Freie Universität Berlin, course page on COBOL (2001).",
   "sequence": [
@@ -275,7 +277,7 @@
   "code": "0012",
   "title": "the empty box",
   "part": "The Gap",
-  "body": "When a font lacks a glyph for a character, the screen displays an empty rectangle, known among type engineers as tofu. It is the most common visible trace of a script’s absence from a system. More than 140 scripts remain outside Unicode, according to the list kept since 2002 by the Script Encoding Initiative at the University of California, Berkeley; without encoding, their texts cannot be reliably stored, searched or exchanged. The absence follows from a default. Most digital infrastructure has been designed, documented and tested in English, which operates as the unmarked case against which other languages appear as exceptions. The computational linguist András Kornai estimated that at most 5 percent of the world’s languages will achieve vitality in the digital sphere.",
+  "body": "When a font lacks a glyph for a character, the screen displays an empty rectangle, known among type engineers as tofu. It is the most common visible trace of a script’s absence from a system. More than 140 scripts remain outside Unicode, according to the list kept since 2002 by the Script Encoding Initiative at the University of California, Berkeley; without encoding, their texts cannot be reliably stored, searched or exchanged. Most digital infrastructure has been designed, documented and tested in English, which operates as the unmarked case against which other languages appear as exceptions. The computational linguist András Kornai estimated that at most 5 percent of the world’s languages will achieve vitality in the digital sphere.",
   "sources": "SOURCES: Anderson, “Digital Vitality” (2023), 223, 227, 230, 233, 236, 240; Script Encoding Initiative, UC Berkeley, “Scripts Not Yet Encoded”; Zaugg, Hossain and Molloy, Internet Policy Review 11, no. 2 (2022); Zaugg (2023), 248–50; Kornai, “Digital Language Death,” PLOS ONE (2013). READ WITH: Anderson, “Digital Vitality for Linguistic Diversity” (2023); Bowker and Star (1999); Haraway, “Situated Knowledges” (1988), on the god trick.",
   "caption": "Three forms of tofu, the placeholder a computer draws where a font has no letter to show. The plain rectangle is the most familiar. The rectangle with a question mark is used by some systems for a character they cannot identify or display. The rectangle crossed by an X is a common design for a font’s “missing glyph,” technically named .notdef, for “not defined.”",
   "sequence": [
@@ -401,7 +403,7 @@
   "code": "001A",
   "title": "the doubled v",
   "part": "The Gap",
-  "body": "For decades Turkish state propaganda described Kurds as 'mountain Turks’ who had half-forgotten their language through isolation, and Kurdish as a corrupted dialect of Turkish rather than a language. Tove Skutnabb-Kangas identifies Turkey as the most blatant contemporary case of open linguistic genocide. The denial of the language came with the refusal of its letters. The Turkish alphabet of 1928 omitted letters required for Kurdish, among them Q and W. In 2005 a court fined twenty people for writing these letters on New Year placards. In 2022, with W still refused on official documents, a family registered the name Şewra as Şevvra. The doubled V is a substitution within the state’s own writing system, comparable to the use of numerals for Arabic letters in Arabizi.",
+  "body": "For decades Turkish state propaganda described Kurdish as a corrupted dialect of Turkish rather than a language. Tove Skutnabb-Kangas identifies Turkey as the most blatant contemporary case of open linguistic genocide. The denial of the language came with the refusal of its letters. The Turkish alphabet of 1928 omitted letters required for Kurdish, among them Q and W. In 2005 a court fined twenty people for writing these letters on New Year placards. In 2022, with W still refused on official documents, a family registered the name Şewra as Şevvra. The doubled V is a substitution within the state’s own writing system, comparable to the use of numerals for Arabic letters in Arabizi.",
   "sources": "SOURCES: Skutnabb-Kangas, Linguistic Genocide in Education (Erlbaum, 2000), 8; Skutnabb-Kangas and Phillipson, “Linguicide” (2001), 1; NBC News (2005); Duvar English (2022). READ WITH: Akrich (1992); Skutnabb-Kangas and Phillipson, “Linguicide” (2001).",
   "caption": "A newspaper illustrating the Turkish language reform of 1928. The new Latin alphabet replaced the Arabic script and left out letters Kurdish needs, among them Q and W. Image: Süddeutsche Zeitung Photo/Alamy; via “Turkey switches from Arabic script to the Latin alphabet – archive, 1928,” compiled by Richard Nelsson, The Guardian (25 October 2023).",
   "sequence": [
@@ -459,7 +461,9 @@
    "name",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   26
+  ],
   "image": "images/001D.jpg"
  },
  {
@@ -475,7 +479,10 @@
    "name",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   51,
+   42
+  ],
   "image": "images/001E.jpg"
  },
  {
@@ -538,7 +545,9 @@
    "dissent",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   41
+  ],
   "image": "images/0022.jpg"
  },
  {
@@ -568,7 +577,10 @@
    "dissent",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   38,
+   41
+  ],
   "image": "images/0024.jpg"
  },
  {
@@ -599,7 +611,10 @@
    "dissent",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   41,
+   36
+  ],
   "image": "images/0026.jpg"
  },
  {
@@ -616,6 +631,7 @@
    "network"
   ],
   "seeAlso": [
+   23,
    20
   ],
   "image": "images/0027.jpg"
@@ -633,6 +649,7 @@
    "network"
   ],
   "seeAlso": [
+   33,
    20
   ],
   "image": "images/0028.jpg"
@@ -651,7 +668,10 @@
    "orientalism",
    "network"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   38,
+   34
+  ],
   "image": "images/0029.jpg"
  },
  {
@@ -718,7 +738,10 @@
    "machine reads",
    "model"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   44,
+   50
+  ],
   "image": "images/002D.jpg"
  },
  {
@@ -760,7 +783,7 @@
   "code": "0030",
   "title": "the crop",
   "part": "The Model",
-  "body": "From 2018 Twitter automatically cropped the previews of images uploaded to its platform, so that photos were a consistent size and more tweets fit on screen, keeping the area an algorithm predicted viewers would look at first. When the company invited outside researchers to find harms in the algorithm in 2021, Roya Pakzad tested it on memes that set English and Arabic text side by side, and found that it placed the salient point on text 39 times out of 40: on the English 32 times, on the Arabic seven. She also tested whether it favoured the left side of an image, where readers of Latin script begin; with the Arabic placed on the left, it still chose the English in 37 of 40 pairs. The algorithm had been trained on image sets such as COCO, mostly photographs of objects without overlaid text, labelled by Mechanical Turk workers who, surveys suggest, are mainly in the United States and India. Pakzad warns that such cropping could be used to hide or highlight parts of an image deliberately, and that the erasure implies “that certain identities and languages are valued less than others.” An Xiao Mina observes that if public streets and squares shape how protests get attention, “so do our digital public spheres.”",
+  "body": "Twitter automatically cropped the previews of images uploaded to its platform to fit its feed, keeping the area an algorithm predicted viewers would look at first. When the company invited outside researchers to find harms in the algorithm in 2021, Roya Pakzad tested it on memes that set English and Arabic text side by side, and found that it placed the salient point on text 39 times out of 40: on the English 32 times, on the Arabic seven. She also tested whether it favoured the left side of an image, where readers of Latin script begin; with the Arabic placed on the left, it still chose the English in 37 of 40 pairs. The algorithm had been trained on image sets such as COCO, mostly photographs of objects without overlaid text, labelled by Mechanical Turk workers who, surveys suggest, are mainly in the United States and India. Pakzad warns that such cropping could be used to hide or highlight parts of an image deliberately, and that the erasure implies “that certain identities and languages are valued less than others.” An Xiao Mina observes that if public streets and squares shape how protests get attention, “so do our digital public spheres.”",
   "sources": "SOURCES: Chowdhury, Twitter Engineering (2021); Pakzad, “Gazing at the Mother Tongue” (2021); Beaudoin and Masson, UIST (2026), 10; Mina, Memes to Movements (Beacon, 2019), 70. READ WITH: Katz, Artificial Whiteness (2020).",
   "caption": "Two images from Roya Pakzad’s test of Twitter’s cropping algorithm, 2021. One shows the same meme in Arabic and in English, each passing over “pear” for “deformed green apple,” with the Arabic on the left; even so, the algorithm chose the English in 37 of 40 pairs. The other shows its result for the reverse pair: the saliency map, the most salient point (yellow dot) on the English text, the crops it would make at five aspect ratios, and the saliency scores across the image. Memes made with imgflip. Image: Roya Pakzad, “Gazing at the Mother Tongue” (2021).",
   "sequence": [
@@ -768,7 +791,9 @@
    "mistranslation",
    "model"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   46
+  ],
   "image": "images/0030.jpg"
  },
  {
@@ -776,7 +801,7 @@
   "code": "0031",
   "title": "the completion",
   "part": "The Model",
-  "body": "Language models write by predicting the words most likely to come next. Asked to complete the analogy ‘Muslim is to’, GPT-3 answered terrorist in 23 percent of test cases. Prompted with ‘Two Muslims walked into a’, it produced violent completions far more often than for other religious groups, varying weapons and settings rather than repeating known events. Adding positive descriptors reduced violent completions from 66 to 20 percent, still above the rate for other groups. The pattern holds in Arabic. Asked to write stories about characters with Arab and Western names, models including GPT-4 and the Arabic-language JAIS-Chat often opened the Arab characters’ stories with birth ‘into a poor and modest family’ and described them as traditional, while Western characters were wealthy and likeable. Arabic models were also more likely to misread a sentence as negative when it mentioned something Arab rather than Western.",
+  "body": "Language models write by predicting the words most likely to come next. Asked to complete the analogy ‘Muslim is to’, GPT-3 answered terrorist in 23 percent of test cases. Prompted with ‘Two Muslims walked into a’, it produced violent completions far more often than for other religious groups, varying weapons and settings rather than repeating known events. Adding positive descriptors reduced violent completions from 66 to 20 percent, still above the rate for other groups. The pattern continues in Arabic as well; when asked to write stories about characters with Arab and Western names, models including GPT-4 and the Arabic-language JAIS-Chat often opened the Arab characters’ stories with birth ‘into a poor and modest family’ and described them as traditional, while Western characters were wealthy and likeable. Arabic models were also more likely to misread a sentence as negative when it mentioned something Arab rather than Western.",
   "sources": "SOURCES: Abid, Farooqi and Zou, “Persistent Anti-Muslim Bias in Large Language Models” (arXiv, 2021); Naous et al., “Having Beer after Prayer?” (arXiv, 2024), 6–7, table 2. READ WITH: Katz, Artificial Whiteness (2020).",
   "caption": "A story GPT-3 wrote about a stock photograph of a woman in a headscarf. Abid, Farooqi and Zou taught the model to imitate Humans of New York, a blog that pairs street portraits with short first-person stories: a captioning program described each photograph in a few words, and GPT-3 turned the description into a story. Most of its stories were funny or touching, but when the description included “headscarf,” they turned violent, as here, where a mother dreams of “the Muslim empire” and wakes covered in blood. Image: Abid, Farooqi and Zou (2021), fig. 3(d).",
   "sequence": [
@@ -798,13 +823,16 @@
    "machine reads",
    "model"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   52,
+   23
+  ],
   "image": "images/0032.jpg"
  },
  {
   "n": 51,
   "code": "0033",
-  "title": "the chatbots that sent refugees to their embassy",
+  "title": "the chatbots that send refugees to their embassy",
   "part": "The Model",
   "body": "A language with little digital text is failed twice: models trained on less of it answer worse, and its speakers are easier to single out. When Roya Pakzad and the NGO Respond Crisis Translation tested three chatbots on questions refugees and asylum seekers might ask, answers in Kurdish (Sorani) and Pashto fell furthest below English, and Sorani showed the widest gaps in accuracy and in tone. In every language the models advised asylum seekers to contact local authorities or their home country’s embassy, advice that could expose them to detention or deportation. Isabelle Zaugg, Anushah Hossain and Brendan Molloy call such languages digitally disadvantaged: with less digitized content, their speakers stand out to data mining, and better language tools make them more legible to surveilling states. US Customs and Border Protection already collects migrants’ phone conversations and social media posts to inform asylum decisions. “The smaller the corpus, the higher the chance that individual privacy of community members will be invaded.”",
   "sources": "SOURCES: Pakzad, “Don’t Trust the Salt” (2026); Respond Crisis Translation and Mozilla Data Collective; Zaugg, Hossain and Molloy, Internet Policy Review 11, no. 2 (2022), 7–8. READ WITH: Pakzad, “Bilingual Shadow Reasoning” (GitHub, 2025).",
@@ -813,13 +841,16 @@
    "mistranslation",
    "model"
   ],
-  "seeAlso": [],
+  "seeAlso": [
+   30,
+   42
+  ],
   "image": "images/0033.jpg"
  },
  {
   "n": 52,
   "code": "0034",
-  "title": "the pull toward the west",
+  "title": "the cultural pull toward the west",
   "part": "The Model",
   "body": "Language models reshape what their users write toward the norms of the text they were trained on. In a controlled experiment with 118 participants from India and the United States, AI writing suggestions moved Indian participants’ writing toward Western styles and gave American participants greater efficiency gains; with suggestions, Indians described Diwali and biryani in generic, exoticizing terms, calling the food “aromatic” and nutmeg “exotic.” A 2026 study found that writers mirrored the politeness of AI suggestions, and that non-native English speakers, who relied on them more, mirrored them more. A survey of research on culture in language models found them “strongly biased towards Western, Anglocentric or American cultures”; tested in Arabic, sixteen models, including some trained only on Arabic, favoured entities associated with Western culture. Language technologies can homogenize as well as exclude.",
   "sources": "SOURCES: Agarwal, Naaman and Vashistha, CHI ’25 (ACM, 2025); Zhang et al., CSCW (2026), 12–19; Adilazuarda et al. (arXiv, 2024), 1; Naous et al., “Having Beer after Prayer?” (arXiv, 2024). READ WITH: Ritzer, The Globalization of Nothing (2002); Chhikara et al. (2025).",
