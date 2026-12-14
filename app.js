@@ -31,11 +31,11 @@
   /* ---------- title letters ---------- */
   const tg = $('#title-grid');
   ['THE', 'SCRIPT', 'IN', 'THE', 'MACHINE'].forEach(w => {
-    for (let i = 0; i < 7; i++) { const s = document.createElement('span'); s.textContent = w[i] || ''; s.setAttribute('aria-hidden', 'true'); tg.append(s); }
+    for (let i = 0; i < 8; i++) { const s = document.createElement('span'); s.textContent = w[i] || ''; s.setAttribute('aria-hidden', 'true'); tg.append(s); }
   });
 
-  /* ---------- squares: 9 x 8, 18 left empty, the last holds [ ] ---------- */
-  const SLOTS = 72, nBlank = SLOTS - 1 - cards.length;
+  /* ---------- squares: 8 x 8, 10 left empty, the last holds [ ] ---------- */
+  const SLOTS = 64, nBlank = SLOTS - 1 - cards.length;
   const blanks = new Set(); for (let k = 0; k < nBlank; k++) blanks.add(Math.round(1 + k * (SLOTS - 3) / (nBlank - 1)));
   const squares = new Map(); let n = 1, bracketEl;
   for (let i = 0; i < SLOTS; i++) {
