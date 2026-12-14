@@ -234,7 +234,7 @@ button.sq:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 .sq.bracket.current { background: var(--ink); color: var(--bg); }
 
 /* while a sequence is lit, its images sit back so the square you hover or open stands out */
-#grid.seq-on .sq.show:not(.here) img { opacity: 0.4; }
+#grid.seq-on .sq.show:not(.here) img { opacity: 0.35; }
 #grid.seq-on .sq.show.noimg:not(.here) { background: color-mix(in srgb, var(--ink) 40%, var(--bg)); }
 #grid .sq.here { outline: 2px solid var(--ink); outline-offset: -2px; z-index: 1; }
 #grid .sq.show.has-img { color: transparent; }
