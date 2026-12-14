@@ -37,10 +37,10 @@
   /* ---------- squares: 9 x 8, 18 left empty, the last holds [ ] ---------- */
   const SLOTS = 72, nBlank = SLOTS - 1 - cards.length;
   const blanks = new Set(); for (let k = 0; k < nBlank; k++) blanks.add(Math.round(1 + k * (SLOTS - 3) / (nBlank - 1)));
-  const squares = new Map(); let n = 1;
+  const squares = new Map(); let n = 1, bracketEl;
   for (let i = 0; i < SLOTS; i++) {
     let el;
-    if (i === SLOTS - 1) { el = document.createElement('div'); el.className = 'sq bracket'; el.textContent = '[ ]'; el.setAttribute('aria-hidden', 'true'); }
+    if (i === SLOTS - 1) { el = document.createElement('button'); el.className = 'sq bracket'; el.dataset.n = 'info'; el.textContent = '[ ]'; el.setAttribute('aria-label', 'How to read this index'); bracketEl = el; }
     else if (blanks.has(i) || n > cards.length) { el = document.createElement('div'); el.className = 'sq'; }
     else {
       const c = byN.get(n);
@@ -57,6 +57,7 @@
   /* ---------- footer keywords ---------- */
   ORDER.forEach(k => { const b = document.createElement('button'); b.textContent = k; b.dataset.seq = k; keywords.append(b); });
 
+  const val = d => d === 'info' ? 'info' : +d;
   /* ---------- state ---------- */
   const st = { hover: null, locked: null, zoom: false, seqPreview: null, seqLocked: null, flash: null };
   const shownCard = () => st.hover || st.locked;
@@ -69,9 +70,14 @@
       el.classList.toggle('show', !!inSeq || num === cur);
       el.classList.toggle('dim', !!seq && !inSeq && num !== cur);
       el.classList.toggle('current', num === cur && !el.classList.contains('has-img'));
+      el.classList.toggle('here', num === cur);
     }
+    grid.classList.toggle('seq-on', !!seq);
+    bracketEl.classList.toggle('current', cur === 'info');
+    bracketEl.classList.toggle('dim', !!seq);
     for (const b of keywords.children) b.classList.toggle('on', b.dataset.seq === seq);
-    if (cur) { intro.hidden = true; cardEl.hidden = false; if (cardEl.dataset.n !== String(cur)) drawCard(byN.get(cur)); cardEl.classList.toggle('zoom', st.zoom); markCardSeq(seq); }
+    cardEl.classList.toggle('info', cur === 'info');
+    if (cur) { intro.hidden = true; cardEl.hidden = false; if (cardEl.dataset.n !== String(cur)) { if (cur === 'info') drawInfo(); else drawCard(byN.get(cur)); } cardEl.classList.toggle('zoom', st.zoom); markCardSeq(seq); }
     else { intro.hidden = false; cardEl.hidden = true; cardEl.dataset.n = ''; }
   }
 
@@ -106,22 +112,52 @@
     let px = parseFloat(getComputedStyle(h).fontSize); const min = px * 0.6;
     while (h.scrollWidth > h.clientWidth + 1 && px > min) { px -= 1; h.style.fontSize = px + 'px'; }
   }
+  // From the info card, forward is the first card and back is the last.
+  function stepFrom(cur, d) { if (cur === 'info') return d > 0 ? 1 : cards.length; return ((cur - 1 + d + cards.length) % cards.length) + 1; }
+
+  /* ---------- the info card, opened from [ ] ---------- */
+  const INFO = {
+    statement: ['From metal type to keyboards to fonts, the dominant tools that carry text have been designed largely in the West, around the Latin alphabet, and under the economic pressures of mass production. Infrastructure is built on what precedes it, so that new systems inherit the constraints of older ones. Optical fibre runs along railway lines; the QWERTY keyboard passed from the typewriter to the computer; Persian computer fonts descended from typewriter fonts. Through such path dependence, a hierarchy of languages established for one technology is reproduced in the next.',
+      'This index collects the places where that inheritance shows in the Perso-Arabic script and the languages written in it. Seen in isolation, each gap is easy to dismiss as a technical delay. Seen together, and alongside the history of Perso-Arabic type, they form a much longer negotiation between the script and machines designed elsewhere to reproduce it.'],
+    rows: [
+      ['CARD', 'Each square on the grid is a card: hover to open it, click to keep it open. Each card is numbered in hexadecimal, the base-16 notation Unicode uses to number characters. The box beside the title shows that number the way a computer shows a character it has no font for: as a code in a small box, known as tofu.'],
+      ['SEE ALSO', 'See also points to related cases. Next gives the following card in order; the last card leads back to the first. The arrows, or the arrow keys, move one card back or forward.'],
+      ['SEQUENCE', 'Sequences are threads that cut across the parts: hand, chronology, standard, commons, gap, workaround, name, square, dissent, mistranslation, machine reads, orientalism, ghost work, long term and ground. Choose one below, or on a card, to light its path across the grid and read the index in another order.'],
+      ['SOURCES', 'Sources lists the works a card draws on. Read with suggests further reading that frames it. Captions describe each image and credit its source.']
+    ]
+  };
+  function drawInfo() {
+    cardEl.dataset.n = 'info';
+    cardEl.innerHTML = `
+      <button class="close" data-close>Close</button>
+      <div class="info-body">
+        <header><h2>How to read this index</h2><div class="tofu" aria-hidden="true">[&nbsp;]</div></header>
+        ${INFO.statement.map(p => `<p class="statement">${esc(p)}</p>`).join('')}
+        <dl>${INFO.rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
+        <div class="arrows"><button class="arrow" data-step="-1" aria-label="Last card">${arrow(-1)}</button><button class="arrow" data-step="1" aria-label="First card">${arrow(1)}</button></div>
+      </div>`;
+    cardEl.setAttribute('aria-label', 'How to read this index');
+    fitTitle();
+    const b = cardEl.querySelector('.info-body'); b.style.fontSize = '';
+    let px = parseFloat(getComputedStyle(b).fontSize);
+    while (b.scrollHeight > b.clientHeight + 1 && px > 9) { px -= 0.5; b.style.fontSize = px + 'px'; }
+  }
   function markCardSeq(seq) { cardEl.querySelectorAll('[data-seq]').forEach(b => b.classList.toggle('on', b.dataset.seq === seq)); }
 
   /* ---------- interactions ---------- */
-  grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq'); if (!sq) return; if (sq.dataset.n) { st.hover = +sq.dataset.n; st.zoom = false; render(); } else if (shownCard() || st.seqFromCard) toNeutral(); });
+  grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq'); if (!sq) return; if (sq.dataset.n) { st.hover = val(sq.dataset.n); st.zoom = false; render(); } else if (st.locked) { st.hover = null; render(); } else if (shownCard() || st.seqFromCard) toNeutral(); });
   // Leaving the square and the card together returns the board to neutral; moving from the square into its card keeps it open.
   const toNeutral = () => { st.hover = null; st.locked = null; st.zoom = false; if (st.seqFromCard) { st.seqLocked = null; st.seqFromCard = false; } render(); };
   grid.addEventListener('pointerleave', e => {
-    if (shownCard() && cardEl.contains(e.relatedTarget)) { st.locked = shownCard(); st.hover = null; render(); }
+    if (shownCard() && cardEl.contains(e.relatedTarget)) { if (!st.locked) st.locked = shownCard(); st.hover = null; render(); }
     else toNeutral();
   });
   cardEl.addEventListener('pointerleave', e => { if (!grid.contains(e.relatedTarget)) toNeutral(); });
-  grid.addEventListener('focusin', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; render(); } });
+  grid.addEventListener('focusin', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = val(sq.dataset.n); render(); } });
   grid.addEventListener('focusout', () => { st.hover = null; render(); });
   grid.addEventListener('click', e => {
     const sq = e.target.closest('.sq[data-n]'); if (!sq) return;
-    const num = +sq.dataset.n; st.locked = st.locked === num ? null : num; st.zoom = false; render();
+    const num = val(sq.dataset.n); st.locked = st.locked === num ? null : num; st.zoom = false; render();
   });
 
   cardEl.addEventListener('pointerover', e => { if (e.target.closest('.media')) { st.zoom = true; render(); } });
@@ -131,7 +167,7 @@
     if (t.matches('.media')) { st.zoom = !st.zoom; }
     else if (t.dataset.seq) { st.seqLocked = st.seqLocked === t.dataset.seq ? null : t.dataset.seq; st.seqFromCard = !!st.seqLocked; }
     else if (t.dataset.go) { st.locked = +t.dataset.go; st.hover = null; st.zoom = false; }
-    else if (t.dataset.step) { const cur = shownCard(); st.locked = ((cur - 1 + +t.dataset.step + cards.length) % cards.length) + 1; st.hover = null; st.zoom = false; }
+    else if (t.dataset.step) { st.locked = stepFrom(shownCard(), +t.dataset.step); st.hover = null; st.zoom = false; }
     else if ('close' in t.dataset) { st.locked = null; st.hover = null; }
     render();
   });
@@ -143,7 +179,7 @@
   addEventListener('keydown', e => {
     if (e.key === 'Escape') { st.locked = null; st.hover = null; st.seqLocked = null; st.zoom = false; render(); }
     if (shownCard() && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
-      const d = e.key === 'ArrowRight' ? 1 : -1; st.locked = ((shownCard() - 1 + d + cards.length) % cards.length) + 1; st.hover = null; render();
+      const d = e.key === 'ArrowRight' ? 1 : -1; st.locked = stepFrom(shownCard(), d); st.hover = null; render();
     }
   });
 

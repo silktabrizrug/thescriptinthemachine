@@ -212,3 +212,29 @@ button.sq:focus-visible { outline: 2px solid var(--ink); outline-offset: -4px; }
 @media (prefers-reduced-motion: reduce) {
   .sq, .sq img { transition: none; }
 }
+
+/* ---------- info card, from [ ] ---------- */
+#card.info { display: block; }
+#card .info-body {
+  height: 100%; box-sizing: border-box; overflow-y: auto;
+  padding: 0 calc(28px * var(--s)) calc(24px * var(--s));
+  font-size: calc(13.5px * var(--s)); line-height: 1.45;
+  display: flex; flex-direction: column;
+}
+#card .info-body .statement { margin: 0 0 1em; }
+#card .info-body dl {
+  display: grid; grid-template-columns: calc(110px * var(--s)) 1fr;
+  column-gap: calc(20px * var(--s)); row-gap: 0.9em;
+  margin: 0.6em 0 0; padding-top: 1.2em; border-top: var(--line);
+}
+#card .info-body dt { font-weight: 700; font-size: 0.8em; letter-spacing: 0.08em; padding-top: 0.2em; }
+#card .info-body dd { margin: 0; }
+#card .info-body .arrows { margin-top: auto; padding-top: 1em; align-self: flex-end; }
+.sq.bracket { cursor: pointer; }
+.sq.bracket.current { background: var(--ink); color: var(--bg); }
+
+/* while a sequence is lit, its images sit back so the square you hover or open stands out */
+#grid.seq-on .sq.show:not(.here) img { opacity: 0.4; }
+#grid.seq-on .sq.show.noimg:not(.here) { background: color-mix(in srgb, var(--ink) 40%, var(--bg)); }
+#grid .sq.here { outline: 2px solid var(--ink); outline-offset: -2px; z-index: 1; }
+#grid .sq.show.has-img { color: transparent; }
