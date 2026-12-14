@@ -17,7 +17,16 @@
     let cell = W < 900 ? Math.floor(W / 7) : Math.min(108, (W - 32) / 16, (H - 32) / (8 + 60 / 108));
     document.documentElement.style.setProperty('--cell', Math.max(48, cell) + 'px');
   }
-  fit(); addEventListener('resize', () => { fit(); if (typeof fitTitle === 'function') fitTitle(); });
+  // The description shrinks, if it must, to sit inside the space under the title letters.
+  function fitDescription() {
+    const d = $('#description'); if (!d || intro.hidden) return;
+    d.style.fontSize = '';
+    const room = intro.clientHeight - $('#title-grid').offsetHeight - 24;
+    let px = parseFloat(getComputedStyle(d).fontSize);
+    while (d.scrollHeight > room && px > 9) { px -= 0.5; d.style.fontSize = px + 'px'; }
+  }
+  fit(); addEventListener('resize', () => { fit(); fitDescription(); if (typeof fitTitle === 'function') fitTitle(); });
+  document.fonts.ready.then(fitDescription);
 
   /* ---------- title letters ---------- */
   const tg = $('#title-grid');
