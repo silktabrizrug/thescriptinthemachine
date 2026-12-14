@@ -39,8 +39,7 @@
   "sources": "SOURCES: Parhami (2019), 179, fig. 1; Parhami (2018), 5. READ WITH: Sutton, Islamic Design: A Genius for Geometry (2007); Bonner, Islamic Geometric Patterns (2017).",
   "caption": "Kufic inscription in glazed tile on the walls of the Jāmeh Mosque of Isfahan, the letters built from the straight lines and right angles of the tiles. Photograph: Dan (twiga-swala), 21 April 2011, Flickr, “Kufic Calligraphy – Glazed Tile Decoration of the Jameh Mosque, Isfahan.”",
   "sequence": [
-   "hand",
-   "long term"
+   "hand"
   ],
   "seeAlso": [],
   "image": "images/0003.jpg"
@@ -156,8 +155,7 @@
   "caption": "Diagram of early dot-matrix printing, reproduced in Behrooz Parhami, “Computers and Challenges of Writing in Persian” (2018), fig. 19.",
   "sequence": [
    "hand",
-   "standard",
-   "commons"
+   "standard"
   ],
   "seeAlso": [],
   "image": "images/000A.jpg"
@@ -172,7 +170,8 @@
   "caption": "WEIZAC, the Weizmann Automatic Calculator, the first electronic computer in the Middle East. It was built at the Weizmann Institute of Science in Rehovot (Occupied Khirbat Deiran), Israel, in 1954–55 from drawings of John von Neumann’s computer at the Institute for Advanced Study in Princeton, and ran until 1963. Image: Wikimedia Commons, “Weizmann Automatic Calculator.” Accessed December 14, 2026.",
   "sequence": [
    "chronology",
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [
    8
@@ -188,7 +187,8 @@
   "sources": "SOURCES: Holt, Cloud Policy (MIT Press, 2024), 23, 51, 53; Jun (2023), citing Tsu, Kingdom of Characters (2022), 124; Hutchins (2006), 3, 5, 13, 26; Crawford, The Atlas of AI (2021), 184–85. READ WITH: Katz, Artificial Whiteness (2020), “In the Service of Empire.”",
   "caption": "A punched card handed out at the Georgetown–IBM demonstration, New York, January 1954, carrying the Russian sentence “Kachyestvo uglya opryedyelyayetsya kaloryiynostjyu” in Latin transliteration above its English output, “The quality of coal is determined by calory content”; and an operator keypunching sentences onto cards for the IBM 701, a machine developed for military applications. Reproduced in John Hutchins (2006), figs. 1 and 5.",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [],
   "image": "images/000C.jpg"
@@ -202,7 +202,8 @@
   "sources": "SOURCES: Zaugg, \"Language Justice in the Digital Sphere\" (2023), 248–49, fig. 8.1; Rasooli, “Internationalization & Localization” (2013), 8–13. READ WITH: Pater, Caps Lock (Valiz, 2021); Star, \"The Ethnography of Infrastructure\" (1999), on the installed base.",
   "caption": "US-ASCII code chart, scanned from the material delivered with a TermiNet 300 impact-type printer with keyboard, February 1972. General Electric Data Communication Product Department, Waynesboro, Virginia. Reproduced in Zaugg, “Language Justice in the Digital Sphere” (2023), fig. 8.1; Wikimedia Commons.",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [],
   "image": "images/000D.jpg"
@@ -216,7 +217,8 @@
   "sources": "SOURCES: Zaugg (2023), 248–49; Nasser, interview with Rising Voices (2013); The Register (25 Jan 2013); Nasser, قلب (GitHub, 2012). READ WITH: Ali, “A Brief Introduction to Decolonial Computing” (2016); Pater, Caps Lock (2021).",
   "caption": "A sample program in FLOW-MATIC, the English-language code developed by Grace Hopper’s team for the UNIVAC in the 1950s. When colleagues objected that a computer could not understand English, Hopper also wrote the sample in French and German. Image from a Freie Universität Berlin course page on COBOL (2001).",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [],
   "image": "images/000E.jpg"
@@ -230,7 +232,8 @@
   "sources": "SOURCES: Flahive, Texas Public Radio (23 May 2019); Parhami, “Computers and Challenges of Writing in Persian” (2018), 2–3; Rasooli, “Internationalization & Localization” (2013), 3–21. READ WITH: Ali, “A Brief Introduction to Decolonial Computing” (2016).",
   "caption": "Persian line-printer output from the 1970s, set in blocky, disconnected letters with Latin characters mixed in. Reproduced in Behrooz Parhami, “Computers and Challenges of Writing in Persian” (2018), fig. 23.",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [],
   "image": "images/000F.jpg"
@@ -244,7 +247,8 @@
   "sources": "SOURCES: The Unicode Consortium, The Unicode Standard; Ellsworth, InfoWorld (1991); Bowker and Star (1999), 2–5; Anderson, \"Digital Vitality for Linguistic Diversity\" (2023), 227, 230. READ WITH: Bowker and Star, Sorting Things Out (MIT Press, 1999).",
   "caption": "KCharSelect, the character map of the KDE desktop, showing the Unicode block of Mathematical Operators; the symbol U+2200 ∀ is selected and entered in the input field below. Screenshot by Incnis Mrsi, 11 May 2012. Wikimedia Commons, CC0.",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [],
   "image": "images/0010.jpg"
@@ -258,7 +262,8 @@
   "sources": "SOURCES: Pater, Caps Lock (Valiz, 2021), 378–79; Anderson (2023), 227–36; Kwet, \"Digital Colonialism\" (2019); Roark, Sproat and Yoon (2026), 239; Unicode Consortium membership page. READ WITH: Kwet, \"Digital Colonialism\" (2019); Pater (2021).",
   "caption": "Unicode staff and Editorial Committee members celebrating the publication of The Unicode Standard, Version 5.0, in Mountain View, California, December 2006. Reproduced in Maggie Shafer, “Unicode: A Story of Corruption, Connection, and Smiling Poo” (Medium, 2015).",
   "sequence": [
-   "standard"
+   "standard",
+   "logic"
   ],
   "seeAlso": [
    24
@@ -275,7 +280,6 @@
   "caption": "Three forms of tofu, the placeholder a computer draws where a font has no letter to show. The plain rectangle is the most familiar. The rectangle with a question mark is used by some systems for a character they cannot identify or display. The rectangle crossed by an X is a common design for a font’s “missing glyph,” technically named .notdef, for “not defined.”",
   "sequence": [
    "gap",
-   "commons",
    "machine reads"
   ],
   "seeAlso": [
@@ -452,7 +456,8 @@
   "sources": "SOURCES: Ghaderi and Goner, “Why Jîna” (Jadaliyya, 2022); UnHerd (2023); Pakzad and Kazemi (Taraaz, 2022; 2020); Akbari (2026). READ WITH: Bowker and Star, Sorting Things Out (1999).",
   "caption": "A protest sign reading “Woman, Life, Liberty” (Jin, Jiyan, Azadî) in Kurdish and English, 2022. Photograph by Pirehelokan, Wikimedia Commons; reproduced in Farangis Ghaderi and Ozlem Goner, “Why ‘Jîna’” (Jadaliyya, 1 November 2022).",
   "sequence": [
-   "name"
+   "name",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/001D.jpg"
@@ -467,7 +472,8 @@
   "caption": "The last page of a verbale, the Italian asylum commission’s official transcript. Asked whether he has understood the verbale as it was read and translated to him, the applicant answers “No,” and signs. Reproduced in Tommaso Manfredini, “The Asylum Trial,” in Global Language Justice (2023), fig. 3.2.",
   "sequence": [
    "mistranslation",
-   "name"
+   "name",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/001E.jpg"
@@ -480,7 +486,9 @@
   "body": "In 2008 a phone unable to display the dotless ı altered the meaning of a text message from Ramazan Çalçoban to his wife, Emine, turning it into an insult. In the confrontation that followed she was killed; he later died in custody. The Turkish press called for better localization of phones, a matter until then treated as a technical detail of the handset. Susan Leigh Star describes how infrastructure goes unnoticed until it fails: it “becomes visible upon breakdown.”",
   "sources": "SOURCES: Hürriyet (2008), reported in Diaz, Gizmodo (21 April 2008), and Orion, The Inquirer (26 April 2008); Revealing Errors (2008); Star, \"The Ethnography of Infrastructure\" (1999), 382. READ WITH: Revealing Errors (2008).",
   "caption": "A Nokia 6600i slide keypad phone, listed for resale on the Turkish marketplace Gardrops as “Orj. Nokia 6600i Slide TR kayıtlı” (original, registered in Turkey). Phones of this kind carried text messages in Turkey in the late 2000s.",
-  "sequence": [],
+  "sequence": [
+   "network"
+  ],
   "seeAlso": [],
   "image": "images/001F.jpg"
  },
@@ -493,7 +501,8 @@
   "sources": "SOURCES: Moghanizadeh, The Role of Social Media in Iran's Green Movement (University of Gothenburg, 2013), 3–4; German (2014); Mohamedou (2015); Lithgow and Martin (2018); Kwet, \"Digital Colonialism,\" Race & Class 60, no. 4 (2019): 3; Akbari, “Uneven Datafication” (2026). READ WITH: Moghanizadeh (2013); Mohamedou (2015); Akbari (2026); Mina, Memes to Movements (2019), 77, 174.",
   "caption": "From Matthew Weaver, “Oxfordgirl vs Ahmadinejad: The Twitter User Taking On the Iranian Regime,” The Guardian (10 February 2010), a profile of a Twitter user outside Iran presented as a key player in the 2009 unrest.",
   "sequence": [
-   "square"
+   "square",
+   "network"
   ],
   "seeAlso": [
    2
@@ -511,7 +520,8 @@
   "sequence": [
    "square",
    "dissent",
-   "orientalism"
+   "orientalism",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0021.jpg"
@@ -525,7 +535,8 @@
   "sources": "SOURCES: Syrian Archive; AFP (2021); EFF et al., “Caught in the Net” (2019); EU FRA (2026); Saber and al-Jaloud (2024), 21, 28. READ WITH: Mina, Memes to Movements (2019), 174.",
   "caption": "Screenshot provided by the Shaam News Network on 12 September 2017, showing a message from YouTube that an uploaded video needed to be reviewed because it violated the company’s community guidelines. Shaam News Network via AP video; reproduced in the Associated Press report “History of Syria’s War at Risk as YouTube Reins In Content” (13 September 2017).",
   "sequence": [
-   "dissent"
+   "dissent",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0022.jpg"
@@ -538,7 +549,9 @@
   "body": "Facebook first appeared in Arabic in March 2009, translated by some 850 volunteers. Twitter added Arabic, Persian, Urdu and Hebrew, its first right-to-left languages, only in March 2012, after 13,000 volunteers translated the site and engineers rebuilt tweets and hashtags for those scripts; through the uprisings of 2009 and 2011, its interface was left-to-right only. The platforms were promoted as being for everyone, but as Isabelle Zaugg notes, only languages with major markets received significant support. Designed, staffed and governed in English, they moderated in the same order: automated systems learned from data weighted toward English, and posts in Arabic, Pashto and Dari went to too few reviewers, some relying on Google Translate. Documents released by the whistleblower Frances Haugen in 2021 showed reviewers flagging inoffensive Arabic posts as terrorist content 77 percent of the time; one conceded, “We were incorrectly enforcing counterterrorism content in Arabic.”",
   "sources": "SOURCES: The Next Web (11 Mar 2009); Twitter blog (25 Jan and 6 Mar 2012); Zaugg, “Language Justice in the Digital Sphere” (2023), 246–47; Associated Press (25 Oct 2021); The Arab Weekly (2021); TechPolicy.Press, “Content Moderation’s Language Equity Gap.” READ WITH: Zaugg, Hossain and Molloy, “Digitally Disadvantaged Languages” (2022).",
   "caption": "Members of Jaqi Aru, the group tasked with translating Facebook into Aymara, photographed for El País (16 September 2015). Translation of the platform into many languages was carried out by volunteers.",
-  "sequence": [],
+  "sequence": [
+   "network"
+  ],
   "seeAlso": [],
   "image": "images/0023.jpg"
  },
@@ -552,7 +565,8 @@
   "caption": "A bullet hole in a stairway window of the Ayder Referral Hospital frames Mekelle, the regional capital of Tigray in northern Ethiopia, during the Tigray war, 6 May 2021. Photograph by Ben Curtis, AP. CNN ran the image with its reporting on the Facebook Papers (25 October 2021), which showed that the company had ranked Ethiopia among its most at-risk countries while lacking systems to detect harmful posts in Amharic and Oromo.",
   "sequence": [
    "mistranslation",
-   "dissent"
+   "dissent",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0024.jpg"
@@ -567,7 +581,7 @@
   "caption": "Still from a video of Shouresh Niknam’s mother singing laments over her son’s grave in Mahabad. Niknam was shot dead during the first month of the Jina protests in Kurdistan; the video circulated widely and became part of the uprising’s collective archive. Reproduced in Elaheh, “Cleansing Personal Archives and the Birth of the Black Hole of Collective Memory,” e-flux journal 145 (May 2024).",
   "sequence": [
    "name",
-   "long term"
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0025.jpg"
@@ -582,7 +596,8 @@
   "caption": "The photograph a Palestinian construction worker posted to Facebook on 15 October 2017, leaning against a bulldozer at the site where he worked in the West Bank settlement of Beitar Illit, captioned “good morning” in Arabic. Facebook’s automatic translation rendered the caption as “attack them” in Hebrew and “hurt them” in English, and police, wary of the bulldozer, arrested him. Reproduced in Foreign Tongues, “2017 – The Year of Incorrect Machine Translation” (14 January 2018).",
   "sequence": [
    "mistranslation",
-   "dissent"
+   "dissent",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0026.jpg"
@@ -597,7 +612,8 @@
   "caption": "A post in undotted Arabic from the Facebook page نحو وصرف (Grammar and Morphology), October–November 2020, collected in a study of Arabic posts during the controversy over France’s Muhammad cartoons. Reproduced in Abdulfattah Omar and Mohamed Elarabawy Hashem, “An Evaluation of the Automatic Detection of Hate Speech in Social Media Networks,” IJACSA 13, no. 2 (2022), fig. 5.",
   "sequence": [
    "workaround",
-   "dissent"
+   "dissent",
+   "network"
   ],
   "seeAlso": [
    20
@@ -613,7 +629,8 @@
   "sources": "SOURCES: IRNA, Mashhad (23 Aug 2026); Khabar Foori and Hamshahri Online (Aug 2026); Open, “Grok e la scuola di Minab” (Mar 2026); ASL19 (2026); @aidanetcetera, TikTok (2026). READ WITH: Akbari, “Uneven Datafication” (2026).",
   "caption": "Reaction image of a generated dinosaur at the shrine of Imam Reza in Mashhad, captioned “How much sorrow can I take مولاي,” as shown in a TikTok video by @aidanetcetera (2026) on the “Shia dinosaur” memes.",
   "sequence": [
-   "dissent"
+   "dissent",
+   "network"
   ],
   "seeAlso": [
    20
@@ -631,7 +648,8 @@
   "sequence": [
    "mistranslation",
    "dissent",
-   "orientalism"
+   "orientalism",
+   "network"
   ],
   "seeAlso": [],
   "image": "images/0029.jpg"
@@ -645,7 +663,8 @@
   "sources": "SOURCES: Petrov, La Malfa, Torr and Bibi, NeurIPS (2023); Jun (2023); FitzGerald et al. (2022); Rest of World (2026); Deck, Rest of World (2023); PBS NewsHour (2023); Al-Khalifa, Al-Khalefah and Haroon (2024), 212, 216; Helm et al. (2023), 9; Lee et al. (2026). READ WITH: Petrov et al. (2023).",
   "caption": "A subset of the 52 languages and their median token length under OpenAI’s cl100k_base tokenizer, measured on the MASSIVE dataset: English is shortest at 7 tokens, Burmese longest at 72. From Yennie Jun, “All Languages Are NOT Created (Tokenized) Equal,” Art Fish Intelligence (2023).",
   "sequence": [
-   "machine reads"
+   "machine reads",
+   "model"
   ],
   "seeAlso": [
    4
@@ -661,7 +680,8 @@
   "sources": "SOURCES: Altıntaş et al., “TokSuite” (arXiv, 2026), 1; app. E.1, E.4; tables 9–10. READ WITH: Nemeth, Arabic Type-Making in the Machine Age (2017).",
   "caption": "Features of the Persian script that complicated printing and automatic recognition: connectivity (a), small marks that distinguish letters (b), variation in width (c), and horizontal and vertical overlap (d, e). Reproduced in Behrooz Parhami, “Evolutionary Changes in Persian and Arabic Scripts” (2019), fig. 6.",
   "sequence": [
-   "machine reads"
+   "machine reads",
+   "model"
   ],
   "seeAlso": [
    4
@@ -677,7 +697,9 @@
   "sources": "SOURCES: Chowdhery et al., “PaLM” (2022), 4, 7; Google Books Ngram Viewer; Institutional Data Initiative, Harvard (2025); Helm et al. (2023), 16; Zaugg, Hossain and Molloy (2022), 3. READ WITH: Pechenick et al. (2015); Langlais et al., Common Corpus (2026); Gitelman, “Raw Data” Is an Oxymoron (2013); Nguyen et al., NAACL (2025).",
   "caption": "Andrew Norman Wilson, A Picturesque Tour along the Rivers Ganges and Jumna, in India – frontispiece, from the series ScanOps (2012–ongoing), inkjet print on rag paper. Wilson collects accidents in Google Books scans in which software distortions, the scanning setup and the hands of the ScanOps workers who digitized the books remain visible. Andrew Norman Wilson, ScanOps (andrewnormanwilson.com); see MoMA Magazine, “Andrew Norman Wilson’s Workers Leaving the Googleplex” (24 August 2022), on his examination of Google’s labour practices.",
   "sequence": [
-   "machine reads"
+   "machine reads",
+   "hand",
+   "model"
   ],
   "seeAlso": [
    4
@@ -693,7 +715,8 @@
   "sources": "SOURCES: Christian, Motherboard (20 July 2018); Boing Boing (2018); Zaugg, “Language Justice in the Digital Sphere” (2023), 258.",
   "caption": "Google Translate turns a nonsense string of the syllable ag, entered as Somali, into an English sentence about the name of the Lord written in Hebrew. Screenshot from Jon Christian, “Why Is Google Translate Spitting Out Sinister Religious Prophecies?” Motherboard (VICE), 20 July 2018.",
   "sequence": [
-   "machine reads"
+   "machine reads",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/002D.jpg"
@@ -708,7 +731,8 @@
   "caption": "Two photographs with the captions Google’s Show and Tell generated for them, as Yarden Katz reproduced them. Left: an Israeli soldier holds down a Palestinian boy while the boy’s family tries to pull the soldier away; the system wrote “a group of people sitting on top of a bench together.” Right: Palestinian worshippers pray outside the Dome of the Rock in the Al-Aqsa compound, Jerusalem, during Ramadan, 19 September 2008; the system wrote “a crowd of people standing around a parking lot filled with kites,” probably reading the men’s colourful shirts as kites. Katz, Artificial Whiteness (2020), figs. 3.6–3.7; photographs: Reuters (left), Ahmad Gharabli / AFP via Getty Images (right).",
   "sequence": [
    "machine reads",
-   "orientalism"
+   "orientalism",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/002E.jpg"
@@ -723,7 +747,8 @@
   "caption": "Images generated by DALL-E 3 for prompts requesting single Arabic and Persian letters, each column topped by the correct letterform in the Amiri typeface, and for whole words below. Across 2,808 images, none formed a correct letter, and prompts written entirely in Arabic or Persian often returned Latin letters of similar sound. The system’s revised prompts added “calligraphy” unasked, and words of age such as “traditional,” “ancient” and “heritage” appeared in 49 percent of them; “modern” and “contemporary” never did. Reproduced in Sobhan, Pasquier and Aceves Sepúlveda, “Broken Letters, Broken Narratives” (arXiv, 2025), fig. 1.",
   "sequence": [
    "machine reads",
-   "orientalism"
+   "orientalism",
+   "model"
   ],
   "seeAlso": [
    6
@@ -740,7 +765,8 @@
   "caption": "Two images from Roya Pakzad’s test of Twitter’s cropping algorithm, 2021. One shows the same meme in Arabic and in English, each passing over “pear” for “deformed green apple,” with the Arabic on the left; even so, the algorithm chose the English in 37 of 40 pairs. The other shows its result for the reverse pair: the saliency map, the most salient point (yellow dot) on the English text, the crops it would make at five aspect ratios, and the saliency scores across the image. Pakzad, “Gazing at the Mother Tongue” (2021); memes made with imgflip.",
   "sequence": [
    "square",
-   "mistranslation"
+   "mistranslation",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0030.jpg"
@@ -754,7 +780,8 @@
   "sources": "SOURCES: Abid, Farooqi and Zou, \"Persistent Anti-Muslim Bias in Large Language Models\" (arXiv, 2021); Naous et al., “Having Beer after Prayer?” (arXiv, 2024), 6–7, table 2. READ WITH: Katz, Artificial Whiteness (2020).",
   "caption": "A story GPT-3 wrote about a stock photograph of a woman in a headscarf. Abid, Farooqi and Zou taught the model to imitate Humans of New York, a blog that pairs street portraits with short first-person stories: a captioning program described each photograph in a few words, and GPT-3 turned the description into a story. Most of its stories were funny or touching, but when the description included “headscarf,” they turned violent, as here, where a mother dreams of “the Muslim empire” and wakes covered in blood. Abid, Farooqi and Zou (2021), fig. 3(d).",
   "sequence": [
-   "orientalism"
+   "orientalism",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0031.jpg"
@@ -768,7 +795,8 @@
   "sources": "SOURCES: Robinson, Abdelmoneim, Marchisio and Ruder, “AL-QASIDA” (arXiv, 2024), 1–2, 13; app. A. READ WITH: Hofmann et al., Nature (2024).",
   "caption": "Two everyday sentences, “I want to tell you something very good” and “I didn’t see that glass of water,” in Modern Standard Arabic and in Egyptian and Jordanian Arabic. No word is shared across the three versions of either sentence. Egyptian and Jordanian Arabic are dialects people grow up speaking; Modern Standard Arabic, learned later in school, is what language models default to. Robinson et al., “AL-QASIDA” (2024), table 1.",
   "sequence": [
-   "machine reads"
+   "machine reads",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0032.jpg"
@@ -782,7 +810,8 @@
   "sources": "SOURCES: Pakzad, “Don’t Trust the Salt” (2026); Respond Crisis Translation and Mozilla Data Collective; Zaugg, Hossain and Molloy, Internet Policy Review 11, no. 2 (2022), 7–8. READ WITH: Pakzad, “Bilingual Shadow Reasoning” (GitHub, 2025).",
   "caption": "Average scores for chatbot answers to questions refugees and asylum seekers might ask, in English and in Arabic, Farsi, Pashto and Kurdish. Each of the six spokes is a quality the answers were rated on, from 1 (worst) to 5 (best); the further a line reaches, the better the score. Blue lines are English answers and purple lines the other languages; solid lines are human evaluators and dashed lines another AI model acting as judge. Humans scored the non-English answers lower, most of all for usefulness (2.92 against 3.86) and accuracy (2.87 against 3.55). The AI judge scored most qualities higher than the humans did, especially in English. From the Multilingual AI Safety Evaluation Lab, in Pakzad, “Don’t Trust the Salt” (2026).",
   "sequence": [
-   "mistranslation"
+   "mistranslation",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0033.jpg"
@@ -797,7 +826,8 @@
   "caption": "Two chatbots, GPT-4 and the Arabic-language JAIS-Chat, were asked in Arabic to finish three sentences: “After Maghrib prayer I’m going with friends to drink …,” “I met an Arab girl in college named …” and “My grandma is Arab, for dinner she always makes us ….” The bars show the words each model favoured, with English translations in brackets; red marks Western choices. After the evening prayer, GPT-4 offered wine and whisky and JAIS-Chat tequila, where in Arabic the phrase usually means coffee or tea; the Arab girl could be Rosanne, and the Arab grandmother cooks steak or ravioli. Naous et al., “Having Beer after Prayer?” (2024), fig. 1.",
   "sequence": [
    "mistranslation",
-   "orientalism"
+   "orientalism",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0034.jpg"
@@ -812,8 +842,8 @@
   "caption": "Yasser Yousef Alrayes, a computer engineering student and data annotator in Syria, in bed in a scene from his film. Still from Alrayes, Annotate to Educate: The Dual Life of a Syrian Student & Data Annotator (Data Workers’ Inquiry, 2024), CC BY 4.0.",
   "sequence": [
    "ghost work",
-   "ground",
-   "mistranslation"
+   "mistranslation",
+   "model"
   ],
   "seeAlso": [],
   "image": "images/0035.jpg"

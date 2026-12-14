@@ -2,8 +2,8 @@
    States: neutral grid; a sequence flashes every 5 seconds; hovering a square opens its card;
    hovering the card image fills the panel; a sequence (from the footer or the card) shows its path. */
 (async function () {
-  const ORDER = ['hand', 'long term', 'chronology', 'orientalism', 'standard', 'name', 'commons', 'gap',
-    'machine reads', 'workaround', 'ghost work', 'mistranslation', 'square', 'dissent', 'ground'];
+  const ORDER = ['hand', 'logic', 'gap', 'network', 'model', 'chronology', 'orientalism', 'standard', 'name',
+    'machine reads', 'workaround', 'ghost work', 'mistranslation', 'square', 'dissent'];
   const FLASH_EVERY = 5000, FLASH_FOR = 2200;
   const cards = await (await fetch('data/cards.json')).json();
   const byN = new Map(cards.map(c => [c.n, c]));
@@ -122,7 +122,7 @@
     rows: [
       ['CARD', 'Each square on the grid is a card: hover to open it, click to keep it open. Each card is numbered in hexadecimal, the base-16 notation Unicode uses to number characters. The box beside the title shows that number the way a computer shows a character it has no font for: as a code in a small box, known as tofu.'],
       ['SEE ALSO', 'See also points to related cases. Next gives the following card in order; the last card leads back to the first. The arrows, or the arrow keys, move one card back or forward.'],
-      ['SEQUENCE', 'Sequences are threads that cut across the parts: hand, chronology, standard, commons, gap, workaround, name, square, dissent, mistranslation, machine reads, orientalism, ghost work, long term and ground. Choose one below, or on a card, to light its path across the grid and read the index in another order.'],
+      ['SEQUENCE', 'Sequences are threads through the index: hand, logic, gap, network, model, chronology, orientalism, standard, name, machine reads, workaround, ghost work, mistranslation, square and dissent. Choose one below, or on a card, to light its path across the grid and read the index in another order.'],
       ['SOURCES', 'Sources lists the works a card draws on. Read with suggests further reading that frames it. Captions describe each image and credit its source.']
     ]
   };
