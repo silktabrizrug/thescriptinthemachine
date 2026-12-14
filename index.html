@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Script in the Machine: A Critical Index of Perso-Arabic Writing Technology</title>
+<meta name="description" content="Fifty-three cards on the Arabic script and the machines built elsewhere to reproduce it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Courier+Prime:wght@400;700&family=Nunito:wght@800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="app" aria-label="The Script in the Machine">
+  <div id="board">
+    <section id="panel" aria-live="polite">
+      <div id="intro">
+        <div id="title-grid" aria-label="The Script in the Machine"></div>
+        <p id="description">Fifty-three cards on the Arabic script and the machines built elsewhere to reproduce it, from the reed and the&nbsp;[case&nbsp;of&nbsp;sorts] to the code chart, the keyboard and the language model. Each square on the right is a card, numbered as Unicode numbers a character.</p>
+      </div>
+      <article id="card" hidden></article>
+    </section>
+    <section id="grid" aria-label="Cards"></section>
+  </div>
+  <footer id="footer">
+    <span class="label">SEQUENCES</span>
+    <nav id="keywords" aria-label="Sequences"></nav>
+    <span id="count">[53 CARDS]</span>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

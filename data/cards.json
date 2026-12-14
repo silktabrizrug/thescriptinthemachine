@@ -1,0 +1,821 @@
+[
+ {
+  "n": 1,
+  "code": "0001",
+  "title": "the mechanical turk",
+  "part": "The Hand and the Machine",
+  "body": "The Mechanical Turk was a chess-playing machine that appeared to think for itself: a life-size figure in a turban and fur-trimmed robe, dressed as an “oriental sorcerer,” seated at a cabinet of gears. In fact a chess master hidden inside made its moves, working the arm with levers and magnets. Wolfgang von Kempelen built it to impress Empress Maria Theresa and first showed it in Vienna in 1770, less than a century after the city had nearly fallen to an Ottoman siege; its elites now drank Turkish coffee and dressed their servants in Turkish costume. The Turk toured Europe and North America for decades, playing Benjamin Franklin in Paris and Napoleon at Schönbrunn, until a fire destroyed it in Philadelphia in 1854. Kempelen called it a “happy deception,” and in German türken, “to turk,” still means to fake. The orientalist costume, Bernard Geoghegan argues, was the interface: it drew the eye away from the human labour that powered the machine. The name returned in 2005, on a platform built to hide that labour.",
+  "sources": "SOURCES: Crawford, The Atlas of AI (2021), 67–68; Geoghegan, “Orientalism and Informatics” (2020), 47–49, 57; Wikipedia, “Mechanical Turk”; Britannica, “The Mechanical Turk.” READ WITH: Standage, The Turk (2002).",
+  "caption": "An engraving from Joseph Friedrich von Racknitz’s 1789 book on the Turk, one of the illustrations in which he showed how he believed a hidden player sat inside the cabinet and worked the figure. Image: Wikimedia Commons, “Racknitz – The Turk 3.” Accessed December 14, 2026.",
+  "sequence": [
+   "ghost work",
+   "orientalism"
+  ],
+  "seeAlso": [
+   27
+  ],
+  "image": "images/0001.jpg"
+ },
+ {
+  "n": 2,
+  "code": "0002",
+  "title": "the reed",
+  "part": "The Hand and the Machine",
+  "body": "Before print, writing in the Arabic script lived in manuscripts copied by hand. Scribes trained for years in proportion and style, though the finished book seldom records their labour; a page could join script and painting, and a talismanic scroll was made to protect its bearer as well as to be read. The reed pen, the qalam, was cut at an angle suited to a particular calligraphic style, so that the tool carried the proportions of the script. To reproduce those proportions, students copied from a mufradat, an album of letter exercises that sets out each letter of the alphabet in sequence and then in pairs, its size measured in rhombic dots made with the pen, so that every scribe trained in a style wrote its letters alike. A master granted a qualified student an ijāza, a certificate of competence: the standard passed through teaching and lineage rather than through specification. With a pen, a letter was constrained only by the implement, the surface and the skill of the writer.",
+  "sources": "SOURCES: Roark, Sproat and Yoon (2026), 81; Library of Congress, Selections of Arabic, Persian, and Ottoman Calligraphy (mufradat); Nemeth (2017), 170; The Met, 13.228.7.5, 1993.380, 1978.546.35. READ WITH: Benjamin (1969), on ritual value.",
+  "caption": "A reed pen from Roman-era Egypt (30 BCE–364 CE), an ancestor of the calligrapher’s qalam; The Metropolitan Museum of Art, Egyptian Art, Open Access. With it, the opening page of an Ottoman album of mufradat, or letter exercises, nineteenth century: the single letters of the Arabic alphabet run in order across the top three lines, and below a rosette ba is joined in turn to the letters that follow it, in black nastaʿliq framed by cloud bands and flowers on a gold ground. Library of Congress, Selections of Arabic, Persian, and Ottoman Calligraphy, via the World Digital Library and Wikimedia Commons (public domain).",
+  "sequence": [
+   "hand"
+  ],
+  "seeAlso": [],
+  "image": "images/0002.jpg"
+ },
+ {
+  "n": 3,
+  "code": "0003",
+  "title": "the tile",
+  "part": "The Hand and the Machine",
+  "body": "Square Kufic is a geometric form of the Arabic script in which each letter is built from uniform square units laid on a grid. On the walls of the Jāmeh Mosque of Isfahan, inscriptions in this style are set in glazed tile and brick. The grid turns the curves of the pen into straight lines and right angles, so that the letters follow the material rather than the hand. Here calligraphy and geometric pattern, often treated as separate arts, become one practice. Behrooz Parhami, an engineer who designed Persian fonts for early computers, reads such walls as a forerunner of digital type, in which “a black or white tile represents a pixel.”",
+  "sources": "SOURCES: Parhami (2019), 179, fig. 1; Parhami (2018), 5. READ WITH: Sutton, Islamic Design: A Genius for Geometry (2007); Bonner, Islamic Geometric Patterns (2017).",
+  "caption": "Kufic inscription in glazed tile on the walls of the Jāmeh Mosque of Isfahan, the letters built from the straight lines and right angles of the tiles. Photograph: Dan (twiga-swala), 21 April 2011, Flickr, “Kufic Calligraphy – Glazed Tile Decoration of the Jameh Mosque, Isfahan.”",
+  "sequence": [
+   "hand",
+   "long term"
+  ],
+  "seeAlso": [],
+  "image": "images/0003.jpg"
+ },
+ {
+  "n": 4,
+  "code": "0004",
+  "title": "the case of sorts",
+  "part": "The Hand and the Machine",
+  "body": "The first book printed in Arabic from movable type came not from the Middle East but from Italy: a Book of Hours, Kitab Salat al-Sawa'i, printed in Fano in 1514, probably for Christian communities in Syria. The first printed Qur'an followed in Venice in 1537–38. Movable type had been developed for scripts of discrete letters. To print Arabic, letters that had overlapped and stacked were redrawn to stand side by side; founders settled on four forms per letter and still needed more than twice the sorts of a Latin font, and combinations a scribe formed in one stroke were cast separately or abandoned. In Rome the Medici Oriental Press, founded in 1584 to print for the Christian churches of the Levant, paid the punchcutter Robert Granjon for every matrix he cut, and printed Avicenna's Canon of Medicine in 1593. In 1629 Shah Abbas I, shown such type, had a press with its fonts sent to Isfahan; there is no evidence that it was used. Arabic printing began outside the Arabic-speaking world, in European hands.",
+  "sources": "SOURCES: Nizamoglu, “Arabic and the Art of Printing” (2008); Auji (2017), n. 1; Parhami (2019), 180–81; Nemeth (2017), 60; Roark, Sproat and Yoon (2026), 54–55; Arenberg Auctions (2021). READ WITH: Benjamin (1969); Auji, Printing Arab Modernity (2016).",
+  "caption": "Persian or Arabic metal type in the compartments of a typesetter’s tray. Reproduced, as an uncredited web image, in Behrooz Parhami, “Evolutionary Changes in Persian and Arabic Scripts,” TUGboat 40, no. 2 (2019), fig. 5.",
+  "sequence": [
+   "hand",
+   "chronology",
+   "orientalism"
+  ],
+  "seeAlso": [
+   49
+  ],
+  "image": "images/0004.jpg"
+ },
+ {
+  "n": 5,
+  "code": "0005",
+  "title": "the block and the stone",
+  "part": "The Hand and the Machine",
+  "body": "Movable type broke the Arabic script into separate pieces; other ways of printing kept it whole. From about the tenth century, printers in Egypt and the wider Islamic world carved a text into a single block of wood, or cast it in tin, and printed amulets of prayers and Qur’anic verses, so that a whole line, joins and all, came off one surface. More than a hundred such prints survive, but not one block; the trade, kept secret by its makers, was forgotten until 1894. Lithography, invented by Alois Senefelder in 1798, printed from a flat stone on which a scribe wrote directly in greasy ink, so that the printed page kept the look of the manuscript. In Iran, India and North Africa it came to eclipse movable type for much of the nineteenth century; Iran’s first newspaper, in 1837, was lithographed, and Ulrich Marzolph links its dominance to reverence for Nastaliq, which foundry type could barely reproduce. It was also cheaper: in the late 1920s a page written on stone for Urdu cost 4 annas, against one US dollar on a Linotype. Graham Shaw called the result “the mass-produced manuscript.”",
+  "sources": "SOURCES: Bulliet, “Medieval Arabic Ṭarsh” (JAOS, 1987); Schaefer, Enigmatic Charms (2006); The Met, Talismanic Scrolls (11th c.); Nemeth (2017), 26, 150, 153, 286–87, 448; Nizamoglu (2008). READ WITH: Benjamin (1969); Marzolph, “Early Printing History in Iran.”",
+  "caption": "A block-printed amulet, Egypt, eleventh century: prayers and Qur’anic verses in Kufic script, printed on paper from a carved block and rolled into a small case worn on the body. Long before lithography, and before block printing reached Europe, Arabic script was printed in the Islamic world, almost only for amulets like this one. The Metropolitan Museum of Art.",
+  "sequence": [
+   "hand",
+   "chronology"
+  ],
+  "seeAlso": [
+   48
+  ],
+  "image": "images/0005.jpg"
+ },
+ {
+  "n": 6,
+  "code": "0006",
+  "title": "the halo",
+  "part": "The Hand and the Machine",
+  "body": "Influenced by exotic artifacts, such as block-printed amulets, brought back from the Middle East through both conflict and trade with the Ottoman Empire, Italian painters of the fourteenth and fifteenth centuries copied the look of Arabic without its meaning. Giotto, Gentile da Fabriano, Fra Angelico and Masaccio lined the halos and hems of the Virgin with strokes modelled on Arabic, especially the angular Kufic, that spell nothing; the art historian Rosamond Mack calls this pseudo-Arabic. Imported Mamluk metalwork, silks and ceramics supplied further models. Painters seem to have taken these scripts, centuries newer than the Gospels, for the writing of the Holy Land in Christ’s time, and used them to set a scene in the East. In Gentile’s Adoration of the Magi (1423), the Virgin’s halo is divided by rosettes like those on Mamluk dishes. By the sixteenth century, as Italian churches recast early Christianity as Roman, the eastern script left their altarpieces. Four centuries on, Edward Said pointed out that the writing on the wall of Gérôme’s orientalist painting The Snake Charmer was illegible too.",
+  "sources": "SOURCES: Mack, Bazaar to Piazza (2001), 51–52, 69, 71; Palace of Typographic Masonry, “Pseudo Kufic on Gentile da Fabriano’s Madonna (1415)”; Nochlin, “The Imaginary Orient” (1983), 191. READ WITH: Sobhan, Pasquier and Aceves Sepúlveda (2025); Said, Orientalism (1978).",
+  "caption": "Detail of the Virgin’s halo in a Madonna by Gentile da Fabriano, early fifteenth century. Gold strokes shaped like angular Kufic Arabic run around the halo but spell no words. Image: Palace of Typographic Masonry, “Pseudo Kufic on Gentile da Fabriano’s Madonna (1415).” Accessed December 14, 2026.",
+  "sequence": [
+   "hand",
+   "orientalism"
+  ],
+  "seeAlso": [
+   47
+  ],
+  "image": "images/0006.jpg"
+ },
+ {
+  "n": 7,
+  "code": "0007",
+  "title": "the utility of printing",
+  "part": "The Hand and the Machine",
+  "body": "Printing in the Arabic script reached the Middle East late, and usually by way of Europe. A psalter printed in 1610 at the monastery of Quzhayya, in Mount Lebanon, set its Arabic in Syriac letters on a press probably brought from Rome. In Aleppo from 1706, ʿAbd Allah Zakhir, an apprentice goldsmith who had never seen a press at work, cut and cast his own Arabic type. In Istanbul in 1729, Ibrahim Müteferrika printed the first book in the Arabic alphabet under an Islamic government, a dictionary, after arguing in “The Utility of Printing” that cheap books would end “the famine of books.” Napoleon brought Arabic type to Egypt in 1798, and Muhammad Ali's press at Bulaq, equipped with presses ordered from Milan, published from 1822. In Iran, travellers brought a Stanhope hand-press, small and easy to operate, to Tabriz around 1816, and presses soon worked in Isfahan and Tehran. Linotype, which cast whole lines from a keyboard, reached Iran in the 1950s and accelerated newspaper production.",
+  "sources": "SOURCES: Nizamoglu, “Arabic and the Art of Printing” (2008); Auji (2017), n. 4; Parhami (2019), 180–81; Nemeth (2017), 24. READ WITH: Auji, Printing Arab Modernity (2016).",
+  "caption": "Pages from the Medici Oriental Press in Rome, 1592–95, including its prospectus of Arabic typefaces cut by the French typefounder Robert Granjon. European type was the model the first presses in the Middle East worked from, and against: Ibrahim Müteferrika cut his own, complaining that European Arabic books were “filled with errors and the type is ugly.”",
+  "sequence": [
+   "hand",
+   "chronology"
+  ],
+  "seeAlso": [
+   47
+  ],
+  "image": "images/0007.jpg"
+ },
+ {
+  "n": 8,
+  "code": "0008",
+  "title": "the typewriter",
+  "part": "The Hand and the Machine",
+  "body": "A typewriter made for Mozaffar al-Din Shah around 1900 is held in the Golestan Palace Museum in Tehran. It arrived as a prestige object; only by the 1950s had Western office-machine companies made the typewriter an instrument of administration in Iran. Its keyboard could not accommodate thirty-two letters in four forms each, so makers merged them: for most letters the initial and medial forms shared a key, as did the final and isolated forms, and only ʿayn and ghayn kept all four. Early Persian keyboards added the four Persian-specific letters to Arabic layouts at arbitrary positions, so that typists could not move between machines; a later unified layout for typewriters and computers, Zood-Gozar, was never adopted in the disruption before and after the revolution. The script was reduced to fit the machine rather than the reverse.",
+  "sources": "SOURCES: Parhami (2019), 182, figs. 8, 11; Golestan Palace Museum, Tehran; Nemeth (2017), 73–82; Roark, Sproat and Yoon (2026), 74–75; Parhami (2018). READ WITH: Mullaney, The Chinese Typewriter (2017).",
+  "caption": "IBM’s Selectric, introduced in 1961, replaced type bars with an interchangeable type ball. Changing the ball changed the typeface or the script, and right-to-left scripts were accommodated by reversing the ball’s direction of travel. Behrooz Parhami typed his first textbook in Tehran on a Selectric with a Persian ball. Titus Nemeth notes, however, that the Selectric offered Arabic no larger character set than earlier machines. Photograph: an Arabic Selectric restored by Philly Typewriter, Philadelphia.",
+  "sequence": [
+   "hand",
+   "standard"
+  ],
+  "seeAlso": [
+   52
+  ],
+  "image": "images/0008.jpg"
+ },
+ {
+  "n": 9,
+  "code": "0009",
+  "title": "the reform",
+  "part": "The Hand and the Machine",
+  "body": "Where the script would not fit the machine, reformers proposed changing the script. In 1928 Türkiye replaced the Arabic script with a Latin alphabet, giving newspapers one month to change and books two; Atatürk called the Arabic letters incomprehensible and blamed them for most Turkish illiteracy. In 1932 Nasri Khattar, then a business graduate in Beirut and later an architect, mistyped an Arabic greeting, found the result legible, and developed Unified Arabic, thirty non-joining letters modelled on Latin type; a Beirut foundry cast one design around 1959 with Ford Foundation support, and it found little use. Ahmed Lakhdar Ghazal's ASV-Codar, patented in France in 1954, was rejected in Cairo but taken up in Morocco, where the Ministry of Education ordered Monotype equipment for it, UNESCO supported his institute and the King granted $800,000. Reform depended on sponsors and purchasers as much as on readers.",
+  "sources": "SOURCES: Nemeth (2017), 83–101; Roark, Sproat and Yoon (2026), 18; Parhami (2019), 180; Yaşar (2022). READ WITH: Mullaney, The Chinese Typewriter (2017).",
+  "caption": "Nasri Khattar’s Unified Arabic, filed with the US Patent Office in 1947 and granted in 1950. The drawing sets out its “Beiruti” style: one fixed shape for each Arabic letter, in place of the up to four forms a letter takes depending on its position in a word, so that Arabic could be set from a type case as small as a Latin one. Image: Unified Arabic Archives, via Palace of Typographic Masonry, “Khattar’s Unified Arabic (1947).” Accessed December 14, 2026.",
+  "sequence": [
+   "name",
+   "hand"
+  ],
+  "seeAlso": [],
+  "image": "images/0009.jpg"
+ },
+ {
+  "n": 10,
+  "code": "000A",
+  "title": "the licence",
+  "part": "The Hand and the Machine",
+  "body": "From the 1950s Arabic and Persian type was made to the order of those who bought the machines. Ettela'at in Tehran asked Linotype for a simplified Persian typeface in 1963 but committed only in 1968, when a large equipment order gave the request weight. Line printers of the 1970s left gaps between letters meant to join, and dot-matrix grids, designed for separate Latin letters, were too coarse; Behrooz Parhami's group at Sharif University set a minimum of nine by nine-halves dots for legible Persian. Nastaliq resisted mechanical composition until The Daily Jang announced a phototypesetting system in 1981, built on a corpus of ligatures later licensed to InPage. Thomas Milo and Peter Somers of DecoType tried calligraphic Arabic on a daisy-wheel printer before turning to laser printers and digital type; Microsoft contracted them in 1994, and Apple licensed their fonts in 1998. The letter now answered to the resolution of the hardware and the terms of the licence.",
+  "sources": "SOURCES: Nemeth (2017), 290–305, 345–52, 411–29; Parhami (2019), 183–84; Parhami (2018); Roark, Sproat and Yoon (2026), 130–31. READ WITH: Benjamin (1969).",
+  "caption": "Diagram of early dot-matrix printing, reproduced in Behrooz Parhami, “Computers and Challenges of Writing in Persian” (2018), fig. 19.",
+  "sequence": [
+   "hand",
+   "standard",
+   "commons"
+  ],
+  "seeAlso": [],
+  "image": "images/000A.jpg"
+ },
+ {
+  "n": 11,
+  "code": "000B",
+  "title": "the imperial machine",
+  "part": "The Logic",
+  "body": "The first electronic computer in the Middle East was built in 1954–55 at the Weizmann Institute, in Israel, six years after the state’s founding and the Nakba, from drawings of von Neumann’s Princeton machine. Israel’s defence establishment had a weekly hour on it, and soldiers trained on it went on to found the army’s computing unit. American information machines had served empire before. At the turn of the twentieth century, the US Army combined the telegraph, the commercial typewriter and Hollerith punched cards to record the networks, property and loyalties of Filipino leaders and to put down resistance; the historian Alfred McCoy calls this America’s first information revolution. In South Africa, IBM supplied the punched-card system that registered the population by race under apartheid. Iran’s first computer, in 1962, was an IBM 1620 imported to track the output of the National Iranian Oil Company, whose oil a Western consortium had run since the US- and British-backed coup of 1953. The mismatch between the Persian alphabet and hardware built for the Roman alphabet later became a major force behind Iran’s own computer industry. Michael Kwet likens such infrastructure to colonial railways, built to serve the metropole.",
+  "sources": "SOURCES: Kwet, “Digital Colonialism” (2019), 7, 14–15, citing McCoy (2009); IEEE Milestone, WEIZAC Computer (2006); Heidari, Jafari Navimipour and Unal (2022), 7–8; FRUS 1951–54, Iran, doc. 373. READ WITH: Rosen (1969); Sa’di and Masalha (2023).",
+  "caption": "WEIZAC, the Weizmann Automatic Calculator, the first electronic computer in the Middle East. It was built at the Weizmann Institute of Science in Rehovot (Occupied Khirbat Deiran), Israel, in 1954–55 from drawings of John von Neumann’s computer at the Institute for Advanced Study in Princeton, and ran until 1963. Image: Wikimedia Commons, “Weizmann Automatic Calculator.” Accessed December 14, 2026.",
+  "sequence": [
+   "chronology",
+   "standard"
+  ],
+  "seeAlso": [
+   8
+  ],
+  "image": "images/000B.jpg"
+ },
+ {
+  "n": 12,
+  "code": "000C",
+  "title": "the intercepted telegram",
+  "part": "The Logic",
+  "body": "Much of the technology that carries and reads text was built first for war and surveillance. After the First World War, the US Army’s code-breaking Cipher Bureau worked with Western Union and Postal Telegraph to read the diplomatic and military telegrams on their wires. The telegraph itself favoured alphabets: coded as four-digit numbers, a Chinese message cost twice as much as an English one and took fifteen to twenty times as long. On 7 January 1954, IBM and Georgetown University staged the first public demonstration of machine translation: an operator who knew no Russian typed more than sixty Russian sentences in Latin letters, and the machine returned them in English. Russian was chosen to learn what the Soviet Union was saying. Military agencies funded much research in speech recognition and translation, the Department of Defense commissioned the network that became the internet, and through the Cold War the telephone company that carried the country’s messages also ran its nuclear weapons laboratories. Kate Crawford names the field’s priorities: “command and control, automation, and surveillance.”",
+  "sources": "SOURCES: Holt, Cloud Policy (MIT Press, 2024), 23, 51, 53; Jun (2023), citing Tsu, Kingdom of Characters (2022), 124; Hutchins (2006), 3, 5, 13, 26; Crawford, The Atlas of AI (2021), 184–85. READ WITH: Katz, Artificial Whiteness (2020), “In the Service of Empire.”",
+  "caption": "A punched card handed out at the Georgetown–IBM demonstration, New York, January 1954, carrying the Russian sentence “Kachyestvo uglya opryedyelyayetsya kaloryiynostjyu” in Latin transliteration above its English output, “The quality of coal is determined by calory content”; and an operator keypunching sentences onto cards for the IBM 701, a machine developed for military applications. Reproduced in John Hutchins (2006), figs. 1 and 5.",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [],
+  "image": "images/000C.jpg"
+ },
+ {
+  "n": 13,
+  "code": "000D",
+  "title": "the code chart",
+  "part": "The Logic",
+  "body": "The earliest computers were built to calculate and handled only numbers; as written notation became necessary, they were adapted to the Latin letters of English. ASCII, a US standard of 1964, gave each of the 128 most common characters of American English a numerical identifier and became a default international standard. A code chart from the manual of a 1972 General Electric TermiNet 300 printer sets out its 128 positions: Latin capitals and lowercase letters, digits, punctuation and control codes. Other scripts followed through national standards for Hanzi, Devanagari, Arabic and Hebrew, each supported by the funding of one or more governments. The Arabic-script code pages fitted the alphabet around ASCII in different ways. ISO 8859-6 encoded Arabic but left no positions for the Persian letters gāf, che, pe and zhe; Windows-1256 added them alongside English; Mac Farsi included them but moved ASCII punctuation up by 128 positions, so it was not compatible with ASCII. Text read with the wrong code page turned into mojibake. Isabelle Zaugg traces the bias that followed to this beginning: “Language bias in the digital sphere stems from its origins.”",
+  "sources": "SOURCES: Zaugg, \"Language Justice in the Digital Sphere\" (2023), 248–49, fig. 8.1; Rasooli, “Internationalization & Localization” (2013), 8–13. READ WITH: Pater, Caps Lock (Valiz, 2021); Star, \"The Ethnography of Infrastructure\" (1999), on the installed base.",
+  "caption": "US-ASCII code chart, scanned from the material delivered with a TermiNet 300 impact-type printer with keyboard, February 1972. General Electric Data Communication Product Department, Waynesboro, Virginia. Reproduced in Zaugg, “Language Justice in the Digital Sphere” (2023), fig. 8.1; Wikimedia Commons.",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [],
+  "image": "images/000D.jpg"
+ },
+ {
+  "n": 14,
+  "code": "000E",
+  "title": "the english beneath the code",
+  "part": "The Logic",
+  "body": "The foundations of computing are written in English. ASCII encoded the characters of American English; the keywords of nearly every programming language, library and interface are English words such as if, for and function; proposals to add a script to Unicode must be written in English; and all new code builds on existing code. To build the encodings, languages and algorithms through which every other script is processed, an engineer must first work in English, and the infrastructure takes the shape of those able to make it. In 2012 the programmer and artist Ramsey Nasser released قلب (Qalb, “heart”), a functional programming language written entirely in Arabic, and presented it as an art piece and a provocation: even a complete Arabic language would have to call on English to do anything useful. Nasser built it because the link between code and English “is taken as a given and not discussed.”",
+  "sources": "SOURCES: Zaugg (2023), 248–49; Nasser, interview with Rising Voices (2013); The Register (25 Jan 2013); Nasser, قلب (GitHub, 2012). READ WITH: Ali, “A Brief Introduction to Decolonial Computing” (2016); Pater, Caps Lock (2021).",
+  "caption": "A sample program in FLOW-MATIC, the English-language code developed by Grace Hopper’s team for the UNIVAC in the 1950s. When colleagues objected that a computer could not understand English, Hopper also wrote the sample in French and German. Image from a Freie Universität Berlin course page on COBOL (2001).",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [],
+  "image": "images/000E.jpg"
+ },
+ {
+  "n": 15,
+  "code": "000F",
+  "title": "the persianized cobol",
+  "part": "The Logic",
+  "body": "COBOL was created in 1959 by industry and government programmers, who replaced earlier mathematical notation with statements in English words. In the 1970s engineers in Iran set out to Persianize programming languages, COBOL in particular. A consensus soon formed that the difficulty of programming lay in its concepts, not in learning a few English terms such as while x > 0, and the effort was abandoned; the English of code was accepted as the default. Behrooz Parhami, who had learned Fortran on Tehran University’s IBM 1620 in 1967, wrote that in instructing a machine “language considerations are secondary.” Later practice built on that default: a program is internationalized to be localizable “without changing the code,” so the keywords stay English while language, encoding, text direction, keyboard, calendar, time zone and date format become settings of a locale, named in Latin letters as en_US or fa_IR. Iran’s locale sets the Jalali calendar, dates written year-month-day, a clock at UTC+3:30 and a week that begins on Saturday rather than Sunday, as in the United States.",
+  "sources": "SOURCES: Flahive, Texas Public Radio (23 May 2019); Parhami, “Computers and Challenges of Writing in Persian” (2018), 2–3; Rasooli, “Internationalization & Localization” (2013), 3–21. READ WITH: Ali, “A Brief Introduction to Decolonial Computing” (2016).",
+  "caption": "Persian line-printer output from the 1970s, set in blocky, disconnected letters with Latin characters mixed in. Reproduced in Behrooz Parhami, “Computers and Challenges of Writing in Persian” (2018), fig. 23.",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [],
+  "image": "images/000F.jpg"
+ },
+ {
+  "n": 16,
+  "code": "0010",
+  "title": "the unicode",
+  "part": "The Logic",
+  "body": "Unicode assigns each character a number, or code point, such as U+0627 for alif (ا), so that text can be exchanged between systems. First published in 1991, it encodes abstract characters rather than visible shapes, leaving the joining and positional forms of Arabic to the fonts and shaping software of each device. Like other classification systems, the standard is ordinarily invisible; it becomes apparent when a character or script is missing. Admission to the standard requires documentary evidence of a script's use, and conflict can destroy that evidence: the written record of the Kpelle script was largely lost in Liberia's civil wars.",
+  "sources": "SOURCES: The Unicode Consortium, The Unicode Standard; Ellsworth, InfoWorld (1991); Bowker and Star (1999), 2–5; Anderson, \"Digital Vitality for Linguistic Diversity\" (2023), 227, 230. READ WITH: Bowker and Star, Sorting Things Out (MIT Press, 1999).",
+  "caption": "KCharSelect, the character map of the KDE desktop, showing the Unicode block of Mathematical Operators; the symbol U+2200 ∀ is selected and entered in the input field below. Screenshot by Incnis Mrsi, 11 May 2012. Wikimedia Commons, CC0.",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [],
+  "image": "images/0010.jpg"
+ },
+ {
+  "n": 17,
+  "code": "0011",
+  "title": "the consortium",
+  "part": "The Logic",
+  "body": "The Unicode Consortium, a nonprofit based in California, maintains the standard. Its voting members are predominantly large technology companies, full membership carries an annual fee beyond the means of most language communities, and proposals to encode a script must be written in English. The standard now contains more than 3,500 emoji, more than the roughly 2,100 kanji designated for common use in Japanese. New emoji are approved by vote of members, many of whom manufacture the devices on which they appear; scripts depend on proposals prepared by small communities and volunteers.",
+  "sources": "SOURCES: Pater, Caps Lock (Valiz, 2021), 378–79; Anderson (2023), 227–36; Kwet, \"Digital Colonialism\" (2019); Roark, Sproat and Yoon (2026), 239; Unicode Consortium membership page. READ WITH: Kwet, \"Digital Colonialism\" (2019); Pater (2021).",
+  "caption": "Unicode staff and Editorial Committee members celebrating the publication of The Unicode Standard, Version 5.0, in Mountain View, California, December 2006. Reproduced in Maggie Shafer, “Unicode: A Story of Corruption, Connection, and Smiling Poo” (Medium, 2015).",
+  "sequence": [
+   "standard"
+  ],
+  "seeAlso": [
+   24
+  ],
+  "image": "images/0011.jpg"
+ },
+ {
+  "n": 18,
+  "code": "0012",
+  "title": "the empty box",
+  "part": "The Gap",
+  "body": "When a font lacks a glyph for a character, the screen displays an empty rectangle, known among type engineers as tofu. It is the most common visible trace of a script's absence from a system. More than 140 scripts remain outside Unicode, according to the list kept since 2002 by the Script Encoding Initiative at the University of California, Berkeley; without encoding, their texts cannot be reliably stored, searched or exchanged. The absence follows from a default. Most digital infrastructure has been designed, documented and tested in English, which operates as the unmarked case against which other languages appear as exceptions. The computational linguist András Kornai estimated that at most 5 percent of the world's languages will achieve vitality in the digital sphere.",
+  "sources": "SOURCES: Anderson, \"Digital Vitality\" (2023), 223, 227, 230, 233, 236, 240; Script Encoding Initiative, UC Berkeley, \"Scripts Not Yet Encoded\"; Zaugg, Hossain and Molloy, Internet Policy Review 11, no. 2 (2022); Zaugg (2023), 248–50; Kornai, \"Digital Language Death,\" PLOS ONE (2013). READ WITH: Anderson, \"Digital Vitality for Linguistic Diversity\" (2023); Bowker and Star (1999); Haraway, \"Situated Knowledges\" (1988), on the god trick.",
+  "caption": "Three forms of tofu, the placeholder a computer draws where a font has no letter to show. The plain rectangle is the most familiar. The rectangle with a question mark is used by some systems for a character they cannot identify or display. The rectangle crossed by an X is a common design for a font’s “missing glyph,” technically named .notdef, for “not defined.”",
+  "sequence": [
+   "gap",
+   "commons",
+   "machine reads"
+  ],
+  "seeAlso": [
+   12
+  ],
+  "image": "images/0012.jpg"
+ },
+ {
+  "n": 19,
+  "code": "0013",
+  "title": "the emoji before the script",
+  "part": "The Gap",
+  "body": "Japanese mobile carriers offered emoji from the late 1990s, but each encoded them differently, so a picture sent on one network could arrive as another picture, or an empty box, on the next. Apple, Google and Microsoft, voting members of the Unicode Consortium, sought a shared standard as they sold phones in Japan, and emoji entered Unicode 6.0 in 2010. Scripts wait longer. The Script Encoding Initiative at the University of California, Berkeley, founded by Deborah Anderson in 2002, keeps a list of scripts not yet in Unicode; it exceeds 140 entries, historical and living, and each depends on documentation and proposals often prepared without pay. The computational linguist András Kornai estimated that at most 5 percent of the world's languages will achieve vitality in the digital sphere; Isabelle Zaugg extends his method to name the supports a language requires: keyboards, operating systems, platforms and everyday software. Emoji now form a visual language used by billions, yet their additions are decided, in Ruben Pater’s words, “by a small group from the US tech industry.”",
+  "sources": "SOURCES: Shafer, “Unicode: A Story of Corruption, Connection, and Smiling Poo” (Medium, 2015); Script Encoding Initiative, UC Berkeley; Anderson (2023), 227, 240; Kornai, PLOS ONE (2013); Zaugg (2023), 250; Pater, Caps Lock (Valiz, 2021), 378–79. READ WITH: Mina, Memes to Movements (2019), 114.",
+  "caption": "The most popular emoji in each of the nine major emoji categories, according to the Unicode Consortium’s 2021 emoji frequency study, in Google’s Noto Color Emoji designs. Wikimedia Commons, SIL Open Font License.",
+  "sequence": [
+   "standard",
+   "gap"
+  ],
+  "seeAlso": [
+   24
+  ],
+  "image": "images/0013.jpg"
+ },
+ {
+  "n": 20,
+  "code": "0014",
+  "title": "the unjoining of letters",
+  "part": "The Gap",
+  "body": "Most Arabic letters change shape according to their position in a word: initial, medial, final or isolated. Titus Nemeth calls this joining structural: “the connectedness of letters is part of the script's morphology.” In 2007 many web browsers and phones displayed Arabic without these forms, so words appeared as rows of separate letters. The problem had already been solved: Persian word processors held back each letter by one position until the next key decided its shape. What was missing was support in the browsers and operating systems that now carried text online, and the gap affected every joining script, from Persian and Urdu to N'Ko in West Africa. Joined letters could still be set in the wrong style: when Apple added an Urdu keyboard in iOS 8 in 2014, it displayed the language in Naskh, a style many Urdu readers find difficult, rather than the Nastaliq in which Urdu is conventionally read; Nastaliq arrived with iOS 11 in 2017, after a four-year campaign led by the designer Mudassir Azeemi. Brian Roark, Richard Sproat and Su-Youn Yoon locate the failure in how computers handle text: letters are stored as codes, and “the rendering engine has to know how to combine them together.”",
+  "sources": "SOURCES: Nemeth (2017), 17; Parhami (2019), 183; Zaugg (2023), 229; Express Tribune (2014; 2017); Rabwah Times; Roark, Sproat and Yoon (2026), 135. READ WITH: Nemeth (2017); Akrich (1992).",
+  "caption": "Image from Macworld's report “iPhone 3G launches in Jordan, still lacks Arabic support” (19 December 2008), showing Arabic as the iPhone's browser displayed it. The US trade press recorded the broken script as a missing feature awaiting a software update.",
+  "sequence": [
+   "gap"
+  ],
+  "seeAlso": [],
+  "image": "images/0014.jpg"
+ },
+ {
+  "n": 21,
+  "code": "0015",
+  "title": "the speak button that faced the wrong way",
+  "part": "The Gap",
+  "body": "Augmentative and alternative communication devices let people who cannot rely on speech compose messages on a screen and have them spoken, selecting letters, words or symbols by touch, eye gaze or a single switch. Most were designed with English in mind. One manufacturer advertised its device in fifteen languages, but changing the language changed its voices and dictionaries, not the text in its grid. When Therapy Box adapted its app Predictable for Arabic users in the Gulf, the speak, delete and undo buttons and the message window moved to the other side, the speaker icon was mirrored, and the hospital symbol’s red cross became a red crescent; symbol sets designed outside the region had proved hard to read, and Mada in Qatar had built its own, Tawasol. A 2024 review found that users from linguistically diverse backgrounds are often offered English-only systems. Brian Roark, Richard Sproat and Su-Youn Yoon ask how a speaker of another script would write who “can only use a single button press.”",
+  "sources": "SOURCES: Frick, MA thesis (Ohio State, 2020); Bright and Gadgil, Nafath 24 (Mada, 2023); Andzik and LaMarca, Perspectives of the ASHA SIGs (2024); Roark, Sproat and Yoon (2026), 8; PRC-Saltillo, TouchChat Arabic Vocabularies. READ WITH: Roark, Sproat and Yoon (2026), §5.5.",
+  "caption": "The inpatient board in TouchChat’s Arabic vocabularies: sixteen buttons with adapted symbols and Arabic words and phrases for a hospital stay, among them “it hurts,” “nurse,” “when will I go home?” and “thank you.” PRC-Saltillo, “TouchChat – Arabic Vocabularies,” touchchatapp.com/arabic.",
+  "sequence": [
+   "gap"
+  ],
+  "seeAlso": [],
+  "image": "images/0015.jpg"
+ },
+ {
+  "n": 22,
+  "code": "0016",
+  "title": "the arrival of the iphone in the middle east",
+  "part": "The Gap",
+  "body": "Vodafone Egypt began selling the iPhone 3G on 14 November 2008, making Egypt the first Arabic-speaking country to receive it officially. The phone could browse the web, play music and take photographs, but it could not type in Arabic, the country's official language. Arabic has more than 300 million speakers and is among the five most spoken languages in the world. Yet the phones and networks that had carried more than a decade of mobile communication supported its script unevenly, if at all. Robert Phillipson calls this pattern linguistic imperialism, and describes it as structural: “More material resources and infrastructure are accorded to the dominant language than to others.” Lydia H. Liu and Anupama Rao locate the same structure in technology, which serves Global English “while denying the same privilege to most other languages.”",
+  "sources": "SOURCES: Mad (2016); Ethnologue (2025); Moren (2008); iPhone Islam (2008); Liu and Rao (2023), quoted in Zaugg (2023), 249; Phillipson (2013). READ WITH: Zaugg (2023); Phillipson, Linguistic Imperialism (1992); Akrich (1992).",
+  "caption": "Photograph from iPhone Islam’s review of the iPhone 3G, “أول آي-فون 3G في الوطن العربي” (July 2008), posted after a single day of use. The Arabic tech blog recorded the phone’s arrival in the Arab world from the position of its users, including its lack of Arabic input.",
+  "sequence": [
+   "chronology",
+   "workaround"
+  ],
+  "seeAlso": [],
+  "image": "images/0016.jpg"
+ },
+ {
+  "n": 23,
+  "code": "0017",
+  "title": "the arabizi",
+  "part": "The Gap",
+  "body": "Writing Arabic on devices without Arabic characters, users assigned Latin letters to most sounds and numerals to the remainder: 3 for ʿayn (ع), 7 for ḥāʾ (ح), 2 for the glottal stop. The numerals were chosen for their visual resemblance to the Arabic letters. In a 2003 survey of 79 students in Dubai, 55 percent attributed their use of this Arabizi to the ease of typing on an English keyboard; most had learned it from relatives or friends. The system developed without central design.",
+  "sources": "SOURCES: Warschauer, El Said and Zohry (2002); Palfreyman and al Khalil (2003); Roark, Sproat and Yoon, Tools of the Scribe (2026), 191–92. READ WITH: Palfreyman and al Khalil (2003).",
+  "caption": "Mar7aba, hello, written with 7 for ḥāʾ, is among the most common words in Arabizi, the practice of writing Arabic in Latin letters and numerals. Lettered by hand at large scale, the word presents Arabizi as a script with its own visual identity rather than as degraded transliteration.",
+  "sequence": [
+   "workaround"
+  ],
+  "seeAlso": [
+   12
+  ],
+  "image": null
+ },
+ {
+  "n": 24,
+  "code": "0018",
+  "title": "the other tongues of the script",
+  "part": "The Gap",
+  "body": "Arabizi, Arabic written in Latin letters and numerals, has counterparts wherever the Arabic script carries another language. More than 660 million people write in Arabic scripts, among them speakers of Persian, Urdu, Pashto, Kurdish, Uyghur, Sindhi, Balochi, Kashmiri, Somali and Mandinka. Persian in Latin letters is known as Fingilish; Roman Urdu is widely used on phones and social media. Across South Asia the Latin alphabet functions as a scripta franca, so that languages with established scripts are in practice written in two. Kurdish differs: Kurmanji has used a Latin alphabet since Celadet Bedirxan published one in 1932, while Sorani is written in Arabic script. Hard-to-find support or ill-fitting keyboards produced the same workaround as no support at all, and Isabelle Zaugg warns that “these gaps incentivize language shift.” Transliteration, she writes, is “an ingenious workaround” that “also fundamentally degrades the integrity and depth of the language.”",
+  "sources": "SOURCES: Roark, Sproat and Yoon, Tools of the Scribe (2026), 164, 193; Slavs and Tatars (image); Nemeth, Arabic Type-Making in the Machine Age (Brill, 2017), 2, 81; Zaugg, “Language Justice in the Digital Sphere” (2023), 254–55, 259; Pakzad, “Gazing at the Mother Tongue” (2021). READ WITH: Roark, Sproat and Yoon (2026).",
+  "caption": "Diagram from Slavs and Tatars' bilingual Czech and English book on kh and q (p. 36), credited there to kaskus.us. Inside an open mouth, each letter of the Arabic alphabet sits at its point of articulation: qāf (ق) deep in the throat, the labials at the lips. The page sits beside a passage on how qāf is transliterated as q, k or gh.",
+  "sequence": [
+   "workaround"
+  ],
+  "seeAlso": [
+   17,
+   21
+  ],
+  "image": "images/0018.jpg"
+ },
+ {
+  "n": 25,
+  "code": "0019",
+  "title": "the substitutions",
+  "part": "The Gap",
+  "body": "Many languages have been written in Latin characters for want of technical support: Greek as Greeklish; Bulgarian with 4 for ч; Russian email in automatic transliteration until 1997; Thai typed in Latin letters, which Google termed karaoke Thai. Some communities changed script altogether: when Ethiopia granted regional self-government in 1991, advocates for Oromo, the language of the country's largest ethnic group, chose Latin letters over the Ethiopic script, in part because of the digital support available to the Latin alphabet. Oromo is now written predominantly in Latin script; the capacities of existing technology entered a decision about national writing. Isabelle Zaugg describes the options facing speakers of under-supported languages: to struggle with their own script, to switch to a better-supported language, or to transliterate against autocorrect.",
+  "sources": "SOURCES: Koutsogiannis and Mitsikopoulou (2003); Androutsopoulos (2009); Google, \"Pim Thai Dai Laew\"; Kupfer and Muyumba, Language and Coloniality (Pollicy, 2022), 12; Zaugg (2023), 247–48, 253. READ WITH: Zaugg (2023).",
+  "caption": "Image for Google’s “Pim Thai Dai Laew” (“You can type Thai now”), a karaoke keyboard in Google Input Tools that converted Thai typed phonetically in Latin letters into Thai script. Reproduced in Marketing Oops! (26 May 2016).",
+  "sequence": [
+   "gap",
+   "workaround",
+   "name"
+  ],
+  "seeAlso": [],
+  "image": "images/0019.jpg"
+ },
+ {
+  "n": 26,
+  "code": "001A",
+  "title": "the doubled v",
+  "part": "The Gap",
+  "body": "For decades Turkish state propaganda described Kurds as 'mountain Turks' who had half-forgotten their language through isolation, and Kurdish as a corrupted dialect of Turkish rather than a language. Tove Skutnabb-Kangas identifies Turkey as the most blatant contemporary case of open linguistic genocide. The denial of the language came with the refusal of its letters. The Turkish alphabet of 1928 omitted letters required for Kurdish, among them Q and W. In 2005 a court fined twenty people for writing these letters on New Year placards. In 2022, with W still refused on official documents, a family registered the name Şewra as Şevvra. The doubled V is a substitution within the state's own writing system, comparable to the use of numerals for Arabic letters in Arabizi.",
+  "sources": "SOURCES: Skutnabb-Kangas, Linguistic Genocide in Education (Erlbaum, 2000), 8; Skutnabb-Kangas and Phillipson, \"Linguicide\" (2001), 1; NBC News (2005); Duvar English (2022). READ WITH: Akrich (1992); Skutnabb-Kangas and Phillipson, \"Linguicide\" (2001).",
+  "caption": "A newspaper illustrating the Turkish language reform of 1928. The new Latin alphabet replaced the Arabic script and left out letters Kurdish needs, among them Q and W. Photograph: Süddeutsche Zeitung Photo/Alamy; reproduced in “Turkey switches from Arabic script to the Latin alphabet – archive, 1928,” compiled by Richard Nelsson, The Guardian (25 October 2023).",
+  "sequence": [
+   "name"
+  ],
+  "seeAlso": [
+   10
+  ],
+  "image": "images/001A.jpg"
+ },
+ {
+  "n": 27,
+  "code": "001B",
+  "title": "the mturk tasks",
+  "part": "The Gap",
+  "body": "Amazon Mechanical Turk, launched in 2005 and named after the chess automaton, was a platform where people did the tasks computers could not. Employers posted Human Intelligence Tasks as web forms with a set price, filtered workers by approval rating and country, and received the output directly; because the platform’s agreement gave employers rights over every submission, they could reject work, keep it and not pay. In one 2007 snapshot of 128 tasks, almost 100 paid ten cents. Its design set a standard for hidden labour, and that labour filled the gaps the standards left. Unicode let machines store Arabic text but not read it; the reading fell to people. Workers on MTurk labelled the dialect of more than 100,000 Arabic sentences and translated Levantine and Egyptian Arabic for the defence contractor Raytheon BBN, at a fifth of the cost of professionals. Lilly Irani shows how the platform let companies hide their workforce and pass as high-tech firms. Where the chess Turk put difference on display, Bernard Geoghegan observes, Amazon’s Turk hid it; Kate Crawford notes Amazon chose the name “despite the association with racism and trickery.”",
+  "sources": "SOURCES: Irani (2015), 225, 227, 231; Atwood, Coding Horror (2007); Zaidan and Callison-Burch (2014); Zbib et al. (2012, 2013); Geoghegan (2020), 46–49; Crawford (2021), 67–68.",
+  "caption": "Jeff Bezos, Amazon’s founder, who called Mechanical Turk “artificial artificial intelligence,” speaking at the America Business Forum in Miami on 6 November 2025, nine months before Amazon announced, on 25 August 2026, that it would permanently close the platform. It closed on 30 September, after 21 years. Photo: Alexander Tamargo/Getty Images for America Business Forum, via In These Times.",
+  "sequence": [
+   "gap",
+   "ghost work",
+   "orientalism"
+  ],
+  "seeAlso": [
+   1,
+   53
+  ],
+  "image": "images/001B.jpg"
+ },
+ {
+  "n": 28,
+  "code": "001C",
+  "title": "the cost of a letter",
+  "part": "The Gap",
+  "body": "Even supported scripts carried a cost. Turkish distinguishes a dotted and a dotless i in both upper and lower case. When a 1998 proposal on the Unicode mailing list asked for separate Turkish letters, the reply was that Turkish “has different rules, full stop”: the standard reused the Latin i and I and left correct capitalization to locale settings; software built on English casing rules converts between them incorrectly. A single Turkish letter could shift a text message into a larger encoding, cutting its length from 160 characters to 70, and in 2007 a newspaper advised readers to avoid Turkish letters to save money. Technical support preceded cultural adequacy.",
+  "sources": "SOURCES: Cowan, Unicode mailing list (24 July and 12 November 1998); Moore, \"Writing Culture-Safe Managed Code\" (Microsoft, 2004); Schindler, \"The Policeman's Horror\" (2012); Moser, \"The Turkey Test\" (2008); Wisdom (2019). READ WITH: Bowker and Star (1999).",
+  "caption": "Diagram of the casing of the Turkish i, from Anthony Moore, “Writing Culture-Safe Managed Code” (Microsoft, MSDN, 2004). Written for programmers of the .NET Framework, the article presents Turkish as the case in which ordinary software comparisons fail.",
+  "sequence": [
+   "gap"
+  ],
+  "seeAlso": [
+   30
+  ],
+  "image": "images/001C.jpg"
+ },
+ {
+  "n": 29,
+  "code": "001D",
+  "title": "the people iran’s state would not record",
+  "part": "The Network",
+  "body": "A civil registry letter rejected the name Jîna on the grounds that it was Kurdish rather than Iranian. After Jina Amini’s death in custody in 2022, she was known worldwide as Mahsa Amini, the name on her documents rather than the name her family used, so that the registry’s classification extended into global media. Iran’s digital systems drew the same lines: the national identity form omitted the Baháʼí faith from its list of religions, so that Baháʼís had to misstate their religion or forgo the card, and the Shad school app and Tehran’s metro-card kiosks required a national identification number, excluding Afghan refugee children and families without one. A form field determined who could be written into the state’s systems. Azadeh Akbari describes populations drawn into datafied systems “irrespective of their access to, or participation in, digital technologies.”",
+  "sources": "SOURCES: Ghaderi and Goner, “Why Jîna” (Jadaliyya, 2022); UnHerd (2023); Pakzad and Kazemi (Taraaz, 2022; 2020); Akbari (2026). READ WITH: Bowker and Star, Sorting Things Out (1999).",
+  "caption": "A protest sign reading “Woman, Life, Liberty” (Jin, Jiyan, Azadî) in Kurdish and English, 2022. Photograph by Pirehelokan, Wikimedia Commons; reproduced in Farangis Ghaderi and Ozlem Goner, “Why ‘Jîna’” (Jadaliyya, 1 November 2022).",
+  "sequence": [
+   "name"
+  ],
+  "seeAlso": [],
+  "image": "images/001D.jpg"
+ },
+ {
+  "n": 30,
+  "code": "001E",
+  "title": "the village the map could not spell",
+  "part": "The Network",
+  "body": "In December 2018, an asylum seeker from Azad Jammu and Kashmir, identified as A. K, prepared for his interview with an Italian asylum commission. His intake form had recorded his birthplace wrongly, and for nearly two hours his counsel, an interpreter and the researcher Tommaso Manfredini searched Google Maps for his village, trying Latin spellings (Ketli, Kori, Keri, Kary, Qari, Curry, Qeli); no one could type it in Urdu, and the map went blank at the border. The commission’s official transcript, the verbale, is written in Italian alone, a monolingual record of a conversation held in at least two languages among three people. Manfredini argues that a more thorough translation would have reconstructed the facts of the case differently. Lydia Liu and Anupama Rao ask: “can justice be imagined in the absence of linguistic diversity?”",
+  "sources": "SOURCES: Manfredini, “The Asylum Trial,” in Global Language Justice (2023), 106–7, 111–13; Liu and Rao (2023), 12.",
+  "caption": "The last page of a verbale, the Italian asylum commission’s official transcript. Asked whether he has understood the verbale as it was read and translated to him, the applicant answers “No,” and signs. Reproduced in Tommaso Manfredini, “The Asylum Trial,” in Global Language Justice (2023), fig. 3.2.",
+  "sequence": [
+   "mistranslation",
+   "name"
+  ],
+  "seeAlso": [],
+  "image": "images/001E.jpg"
+ },
+ {
+  "n": 31,
+  "code": "001F",
+  "title": "the missing dot that turned a text into an insult",
+  "part": "The Network",
+  "body": "In 2008 a phone unable to display the dotless ı altered the meaning of a text message from Ramazan Çalçoban to his wife, Emine, turning it into an insult. In the confrontation that followed she was killed; he later died in custody. The Turkish press called for better localization of phones, a matter until then treated as a technical detail of the handset. Susan Leigh Star describes how infrastructure goes unnoticed until it fails: it “becomes visible upon breakdown.”",
+  "sources": "SOURCES: Hürriyet (2008), reported in Diaz, Gizmodo (21 April 2008), and Orion, The Inquirer (26 April 2008); Revealing Errors (2008); Star, \"The Ethnography of Infrastructure\" (1999), 382. READ WITH: Revealing Errors (2008).",
+  "caption": "A Nokia 6600i slide keypad phone, listed for resale on the Turkish marketplace Gardrops as “Orj. Nokia 6600i Slide TR kayıtlı” (original, registered in Turkey). Phones of this kind carried text messages in Turkey in the late 2000s.",
+  "sequence": [],
+  "seeAlso": [],
+  "image": "images/001F.jpg"
+ },
+ {
+  "n": 32,
+  "code": "0020",
+  "title": "the uprisings named after the platforms",
+  "part": "The Network",
+  "body": "After Iran's 2009 presidential election, protesters used social media to organize and to communicate abroad despite government filtering, and a phone video of the death of Neda Agha-Soltan circulated worldwide. Western media named the uprisings of 2009 and 2011 after the platforms that carried them; as Somayeh Moghanizadeh records, “western media dubbed the movement ‘The Twitter Revolution.’” The naming credited a technology with political action undertaken by people, and served the commercial interests of the companies named. In Azadeh Akbari’s account, the techno-optimism of the moment was “celebrated by technosolutionist policymakers who unleashed millions in aid.” Michael Kwet places such credit within a larger structure, in which “US multinationals exercise imperial control at the architecture level of the digital ecosystem.”",
+  "sources": "SOURCES: Moghanizadeh, The Role of Social Media in Iran's Green Movement (University of Gothenburg, 2013), 3–4; German (2014); Mohamedou (2015); Lithgow and Martin (2018); Kwet, \"Digital Colonialism,\" Race & Class 60, no. 4 (2019): 3; Akbari, “Uneven Datafication” (2026). READ WITH: Moghanizadeh (2013); Mohamedou (2015); Akbari (2026); Mina, Memes to Movements (2019), 77, 174.",
+  "caption": "From Matthew Weaver, “Oxfordgirl vs Ahmadinejad: The Twitter User Taking On the Iranian Regime,” The Guardian (10 February 2010), a profile of a Twitter user outside Iran presented as a key player in the 2009 unrest.",
+  "sequence": [
+   "square"
+  ],
+  "seeAlso": [
+   2
+  ],
+  "image": "images/0020.jpg"
+ },
+ {
+  "n": 33,
+  "code": "0021",
+  "title": "the arabic uprising with english hashtags",
+  "part": "The Network",
+  "body": "The tag #jan25, named for the first day of Egypt's 2011 protests, made the uprising searchable by a foreign press working in Latin characters. An event conducted in Arabic was indexed by a Latin tag and a date, so that the visibility of political speech depended on its legibility to platforms built around English. Foreign broadcasters did the same with the footage: France 24 and CBC built their coverage of the first hundred days of the 2011 uprisings in the Middle East and North Africa from amateur video, selecting, framing and translating it for foreign audiences. The material included Mariam Salim's video of a young man killed by police in Alexandria and footage of a woman beaten by soldiers in Tahrir Square in December 2011, and the persistence of such evidence depended on the policies of private platforms. Isabelle Zaugg, Anushah Hossain and Brendan Molloy describe the wider condition behind such choices: “the QWERTY Latin character layout remains the default keyboard all over the world.”",
+  "sources": "SOURCES: Lithgow and Martin (2018); Hafez (2014); Bakry (2011); Zaugg, Hossain and Molloy (2022), 4. READ WITH: Akbari, “Uneven Datafication” (2026).",
+  "caption": "A protester in Tahrir Square, Cairo, holds a placard referring to Facebook and Twitter during the 2011 Egyptian revolution. Photograph by Sherif9282, Wikimedia Commons; reproduced in Al Jazeera, “The ‘Facebook Revolutions’ That Weren’t” (8 February 2021).",
+  "sequence": [
+   "square",
+   "dissent",
+   "orientalism"
+  ],
+  "seeAlso": [],
+  "image": "images/0021.jpg"
+ },
+ {
+  "n": 34,
+  "code": "0022",
+  "title": "the hundreds of thousands of videos removed from the syrian war",
+  "part": "The Network",
+  "body": "Syrian activists and citizen journalists uploaded so much footage of the war to YouTube that, by the Syrian Archive’s count, it runs longer than the conflict itself. In 2017 YouTube began using machine learning to remove extremist content, and these videos started to vanish; the Syrian Archive, a Syrian-led collective founded in 2014, has since helped restore more than 650,000. A classifier learns extremism from examples a company chooses, and US platforms built the category around the State Department’s list of foreign terrorist organizations. Arabic footage of a Middle Eastern war fell inside that category, and the titles and narration marking it as documentation were in a language moderation read poorly. A 2026 EU review found such moderation disproportionately affects Muslims and Arabic speakers. The videographer Mos’ab el Achkar, who filmed as evidence for future trials, explained: “Every YouTube video is worth preserving so that one day we can put this regime on trial.”",
+  "sources": "SOURCES: Syrian Archive; AFP (2021); EFF et al., “Caught in the Net” (2019); EU FRA (2026); Saber and al-Jaloud (2024), 21, 28. READ WITH: Mina, Memes to Movements (2019), 174.",
+  "caption": "Screenshot provided by the Shaam News Network on 12 September 2017, showing a message from YouTube that an uploaded video needed to be reviewed because it violated the company’s community guidelines. Shaam News Network via AP video; reproduced in the Associated Press report “History of Syria’s War at Risk as YouTube Reins In Content” (13 September 2017).",
+  "sequence": [
+   "dissent"
+  ],
+  "seeAlso": [],
+  "image": "images/0022.jpg"
+ },
+ {
+  "n": 35,
+  "code": "0023",
+  "title": "the thirteen thousand volunteer translators",
+  "part": "The Network",
+  "body": "Facebook first appeared in Arabic in March 2009, translated by some 850 volunteers. Twitter added Arabic, Persian, Urdu and Hebrew, its first right-to-left languages, only in March 2012, after 13,000 volunteers translated the site and engineers rebuilt tweets and hashtags for those scripts; through the uprisings of 2009 and 2011, its interface was left-to-right only. The platforms were promoted as being for everyone, but as Isabelle Zaugg notes, only languages with major markets received significant support. Designed, staffed and governed in English, they moderated in the same order: automated systems learned from data weighted toward English, and posts in Arabic, Pashto and Dari went to too few reviewers, some relying on Google Translate. Documents released by the whistleblower Frances Haugen in 2021 showed reviewers flagging inoffensive Arabic posts as terrorist content 77 percent of the time; one conceded, “We were incorrectly enforcing counterterrorism content in Arabic.”",
+  "sources": "SOURCES: The Next Web (11 Mar 2009); Twitter blog (25 Jan and 6 Mar 2012); Zaugg, “Language Justice in the Digital Sphere” (2023), 246–47; Associated Press (25 Oct 2021); The Arab Weekly (2021); TechPolicy.Press, “Content Moderation’s Language Equity Gap.” READ WITH: Zaugg, Hossain and Molloy, “Digitally Disadvantaged Languages” (2022).",
+  "caption": "Members of Jaqi Aru, the group tasked with translating Facebook into Aymara, photographed for El País (16 September 2015). Translation of the platform into many languages was carried out by volunteers.",
+  "sequence": [],
+  "seeAlso": [],
+  "image": "images/0023.jpg"
+ },
+ {
+  "n": 36,
+  "code": "0024",
+  "title": "the policies written in languages their users could not read",
+  "part": "The Network",
+  "body": "Facebook did not translate its hate speech and misinformation policies into Dari or Pashto, Afghanistan’s principal languages, and mistranslated its few Pashto reporting categories. In Ethiopia, which a June 2020 internal report ranked among its most at-risk countries, Facebook had no adequate classifiers in Amharic or Oromo, and its community standards reached those languages only after riots over the singer Hachalu Hundessa’s killing that summer. Iranian users got Telegram and WhatsApp terms not fully rendered into intelligible Persian; an Iranian messaging company showed one face in English and another in Persian and Arabic. Users were bound by agreements they could not read and rules they could not see. Isabelle Zaugg names the omission: platforms “have not provided linguistically diverse information regarding the communal need to flag bad content.”",
+  "sources": "SOURCES: AP (2021); CFR (2022); CNN (2021); Pakzad and Kazemi (2020), 6–7, 26; Zaugg (2023), 264. READ WITH: Kwet (2019); Akbari (2026), on data voids.",
+  "caption": "A bullet hole in a stairway window of the Ayder Referral Hospital frames Mekelle, the regional capital of Tigray in northern Ethiopia, during the Tigray war, 6 May 2021. Photograph by Ben Curtis, AP. CNN ran the image with its reporting on the Facebook Papers (25 October 2021), which showed that the company had ranked Ethiopia among its most at-risk countries while lacking systems to detect harmful posts in Amharic and Oromo.",
+  "sequence": [
+   "mistranslation",
+   "dissent"
+  ],
+  "seeAlso": [],
+  "image": "images/0024.jpg"
+ },
+ {
+  "n": 37,
+  "code": "0025",
+  "title": "the protesters who deleted their own record",
+  "part": "The Network",
+  "body": "During the 2022 uprising in Iran, many people deleted their own photographs, messages and posts for their protection, removing much of the record of the movement; the writer Elaheh describes the result as a black hole of collective memory. The state controlled the connection as well as the record. Internet service was cut in Kurdistan province, where the protests began, before shutdowns spread across Iran; mobile networks were then shut each evening while major platforms, app stores and encrypted DNS were blocked. Connectivity was regulated by the clock, and disconnection began at the periphery. Jennifer Holt names the shift such control reflects: “The cloud is now a primary locus of governance.”",
+  "sources": "SOURCES: Elaheh, e-flux journal 145 (2024); OONI technical report (2022); NetBlocks (2022); Internet Society Pulse; Holt, Cloud Policy (MIT Press, 2024), 1. READ WITH: D'Ignazio and Klein, Data Feminism (2020).",
+  "caption": "Still from a video of Shouresh Niknam’s mother singing laments over her son’s grave in Mahabad. Niknam was shot dead during the first month of the Jina protests in Kurdistan; the video circulated widely and became part of the uprising’s collective archive. Reproduced in Elaheh, “Cleansing Personal Archives and the Birth of the Black Hole of Collective Memory,” e-flux journal 145 (May 2024).",
+  "sequence": [
+   "name",
+   "long term"
+  ],
+  "seeAlso": [],
+  "image": "images/0025.jpg"
+ },
+ {
+  "n": 38,
+  "code": "0026",
+  "title": "the literal reading of protest and prayer",
+  "part": "The Network",
+  "body": "Meta’s machine translation and moderation read many languages, including Arabic and Persian, by their dictionary meaning, abstracted from the social and political contexts that give them sense. In 2017 Facebook translated a Palestinian worker’s colloquial Arabic good morning as attack them; he was arrested and released hours later, before an Arabic speaker read the post. Meta removed the Persian slogan marg bar, literally death to but in protest down with, until its Oversight Board ruled the literal reading wrong. Shaheed, glossed as martyr but with several meanings, was the most removed word on Meta’s platforms; in 2024 the Board found the blanket prohibition overbroad. Facebook itself found nearly half of appealed Arabic takedowns in error; a review it commissioned found Arabic over-enforced relative to Hebrew in May 2021, partly for lack of a Hebrew classifier. Yarden Katz, following Alison Adam, describes AI’s aspiration to systems that act “freed from social context.”",
+  "sources": "SOURCES: Haaretz (2017); Language Log (2017); Oversight Board (2023; 2024); AP (2021); BSR (2022); Katz (2020), 6.",
+  "caption": "The photograph a Palestinian construction worker posted to Facebook on 15 October 2017, leaning against a bulldozer at the site where he worked in the West Bank settlement of Beitar Illit, captioned “good morning” in Arabic. Facebook’s automatic translation rendered the caption as “attack them” in Hebrew and “hurt them” in English, and police, wary of the bulldozer, arrested him. Reproduced in Foreign Tongues, “2017 – The Year of Incorrect Machine Translation” (14 January 2018).",
+  "sequence": [
+   "mistranslation",
+   "dissent"
+  ],
+  "seeAlso": [],
+  "image": "images/0026.jpg"
+ },
+ {
+  "n": 39,
+  "code": "0027",
+  "title": "the algospeak",
+  "part": "The Network",
+  "body": "Users writing in Arabic learned to write around automated moderation, a practice known more widely as algospeak: misspelling words deliberately so that classifiers miss them. Palestinian users avoided specific Arabic words, or inserted symbols and spaces between their letters; in the Maghreb, users altered spellings to avoid moderation they perceived as political. Others removed the dots from their Arabic posts, and websites offered to convert any text to undotted form. Arabic was originally written without the dots that distinguish letters of the same shape, and fluent readers can still read it that way; the filters could not. An earlier state of the script became a resource for political speech under algorithmic surveillance. Each variant works until the classifiers learn it, and is then replaced; moderation shaped writing before any post was taken down. Isabelle Zaugg describes writers of under-supported languages working “against the grain of tools such as English autocorrect that constantly rewrite their communications.”",
+  "sources": "SOURCES: AP (2021); Elswah, CDT (2024); Steen et al. (2023); Al-Monitor (2021); Middle East Eye (2021); Omar and Hashem (2022), 231; Zaugg (2023), 247. READ WITH: Nemeth, Arabic Type-Making in the Machine Age (2017); Mina, Memes to Movements (2019), 46, on the grass mud horse.",
+  "caption": "A post in undotted Arabic from the Facebook page نحو وصرف (Grammar and Morphology), October–November 2020, collected in a study of Arabic posts during the controversy over France’s Muhammad cartoons. Reproduced in Abdulfattah Omar and Mohamed Elarabawy Hashem, “An Evaluation of the Automatic Detection of Hate Speech in Social Media Networks,” IJACSA 13, no. 2 (2022), fig. 5.",
+  "sequence": [
+   "workaround",
+   "dissent"
+  ],
+  "seeAlso": [
+   20
+  ],
+  "image": "images/0027.jpg"
+ },
+ {
+  "n": 40,
+  "code": "0028",
+  "title": "the dinosaur on pilgrimage",
+  "part": "The Network",
+  "body": "In August 2026, images of a dinosaur in the desert of Razavi Khorasan, in northeastern Iran, spread online. The province’s Department of Environment announced that they were fake, made with artificial intelligence, and said it had confirmed this with Grok, the chatbot built by Elon Musk’s company xAI, whose analysis it called definitive. A state office had handed the question of what was real to an American chatbot, the same tool that in March, after the US–Israeli strikes on Iran, had told users that footage of a bombed girls’ school in Minab showed a school in Afghanistan. Users answered with more generated images: the dinosaur on pilgrimage to the shrine of Imam Reza in Mashhad, praying, captioned in English and Arabic script, “how much sorrow can I take, مولاي,” my master. The joke travelled furthest in Arabic, among Shia users in Iraq and Lebanon, before reaching English; one commentator suggested Iran’s restricted internet kept it smaller at home. The verdict on what was real came from an American model; what the image meant was decided by its users, across three languages.",
+  "sources": "SOURCES: IRNA, Mashhad (23 Aug 2026); Khabar Foori and Hamshahri Online (Aug 2026); Open, “Grok e la scuola di Minab” (Mar 2026); ASL19 (2026); @aidanetcetera, TikTok (2026). READ WITH: Akbari, “Uneven Datafication” (2026).",
+  "caption": "Reaction image of a generated dinosaur at the shrine of Imam Reza in Mashhad, captioned “How much sorrow can I take مولاي,” as shown in a TikTok video by @aidanetcetera (2026) on the “Shia dinosaur” memes.",
+  "sequence": [
+   "dissent"
+  ],
+  "seeAlso": [
+   20
+  ],
+  "image": "images/0028.jpg"
+ },
+ {
+  "n": 41,
+  "code": "0029",
+  "title": "the prayer translated as terrorism",
+  "part": "The Network",
+  "body": "In May 2021, Instagram briefly banned the hashtag #AlAqsa; Facebook apologized, saying its systems had mistaken the mosque, Islam’s third-holiest site, for the Al-Aqsa Martyrs Brigade on its list of dangerous organizations. In October 2023, its “see translation” feature rendered bios pairing “Palestinian,” the Palestinian flag emoji and the Arabic alhamdulillah (“praise be to God”) as “Praise be to god, Palestinian terrorists are fighting for their freedom.” Meta called it a bug. A name, an emoji and a prayer had each been read as terrorism. Civil society kept the count platforms withheld: Human Rights Watch documented at least 1,050 takedowns or suppressions of Palestine-related content in October and November 2023, and the Palestinian group 7amleh recorded 4,400 violations that year, 69 percent after 7 October. Eliza Campbell notes that the platform was never designed to mediate the world’s political speech and calls its moderation “a bafflingly under-resourced project.”",
+  "sources": "SOURCES: AP (2021); Arab Weekly (2021); 404 Media (2023); Mashable (2023); HRW (2023); 7amleh (2024). READ WITH: D’Ignazio and Klein (2020).",
+  "caption": "Stills from a TikTok video by @ytkingkhan, October 2023, in which he shows his own Instagram profile before and after tapping “See Translation”: a bio of “Palestinian,” the Palestinian flag emoji and the Arabic alhamdulillah rendered as “Praise be to God, Palestinian terrorists are fighting for their freedom.” Reproduced in Mashable’s coverage of Instagram’s apology (October 2023).",
+  "sequence": [
+   "mistranslation",
+   "dissent",
+   "orientalism"
+  ],
+  "seeAlso": [],
+  "image": "images/0029.jpg"
+ },
+ {
+  "n": 42,
+  "code": "002A",
+  "title": "the token",
+  "part": "The Model",
+  "body": "Language models process text in tokens, and the same content can take up to fifteen times as many tokens in one language as in another; Arabic takes roughly three times as many as English. On MASSIVE, a set of assistant commands translated from English, OpenAI’s tokenizer took a median of seven tokens for English and seventy-two for Burmese, and European languages ran shorter than those of the Middle East, Central Asia and the Horn of Africa. Many tokenizers start from bytes; in UTF-8 a Latin letter takes one byte and an Arabic letter two. Because commercial models are priced, rate-limited and bounded by tokens, the difference acts as a tariff on non-English writing, raising cost and shrinking what a model can consider at once. What it returns is less reliable: in a 2024 test of English-to-Arabic translation, reviewers found errors in 32.5 percent of Google Translate’s sentences and 45 percent of GPT-4’s, and one model, dropping a not, reversed a sentence’s meaning. In one asylum claim, machine translation rendered a Dari speaker’s I as we, an inconsistency of the kind used to judge credibility. Paula Helm and colleagues describe technologies that force speakers of disadvantaged languages “to simplify or adapt their communication.”",
+  "sources": "SOURCES: Petrov, La Malfa, Torr and Bibi, NeurIPS (2023); Jun (2023); FitzGerald et al. (2022); Rest of World (2026); Deck, Rest of World (2023); PBS NewsHour (2023); Al-Khalifa, Al-Khalefah and Haroon (2024), 212, 216; Helm et al. (2023), 9; Lee et al. (2026). READ WITH: Petrov et al. (2023).",
+  "caption": "A subset of the 52 languages and their median token length under OpenAI’s cl100k_base tokenizer, measured on the MASSIVE dataset: English is shortest at 7 tokens, Burmese longest at 72. From Yennie Jun, “All Languages Are NOT Created (Tokenized) Equal,” Art Fish Intelligence (2023).",
+  "sequence": [
+   "machine reads"
+  ],
+  "seeAlso": [
+   4
+  ],
+  "image": "images/002A.jpg"
+ },
+ {
+  "n": 43,
+  "code": "002B",
+  "title": "the half-space the model could not read",
+  "part": "The Model",
+  "body": "Persian uses an invisible character, the zero-width non-joiner, to keep the letters of a word from joining without inserting a space, as before the plural ending -hā. In a 2026 benchmark of fourteen language models identical except for how they split text into tokens, inserting zero-width characters into Persian questions cut accuracy by a quarter on average; in Chinese it made no difference. Adding the optional vowel marks, which make Persian more explicit to a human reader, cut accuracy by 41 percent on average and by 60 percent with the tokenizer of Meta’s Llama 3.2. One tokenizer that handled arithmetic in Italian as well as in English lost more than half its accuracy in Persian. The researchers trace the fragility to Persian’s reliance both on spaces between words and on the joining of letters within them. Tokenizer design, they note, “is often treated as an afterthought.”",
+  "sources": "SOURCES: Altıntaş et al., “TokSuite” (arXiv, 2026), 1; app. E.1, E.4; tables 9–10. READ WITH: Nemeth, Arabic Type-Making in the Machine Age (2017).",
+  "caption": "Features of the Persian script that complicated printing and automatic recognition: connectivity (a), small marks that distinguish letters (b), variation in width (c), and horizontal and vertical overlap (d, e). Reproduced in Behrooz Parhami, “Evolutionary Changes in Persian and Arabic Scripts” (2019), fig. 6.",
+  "sequence": [
+   "machine reads"
+  ],
+  "seeAlso": [
+   4
+  ],
+  "image": "images/002B.jpg"
+ },
+ {
+  "n": 44,
+  "code": "002C",
+  "title": "the english books the models are built from",
+  "part": "The Model",
+  "body": "Language models learn from what has been written down, scanned and posted online. Google’s PaLM was trained in 2022 on 780 billion tokens, about 22 percent of them in languages other than English; its books, 13 percent of the whole, were all in English. Google’s published word counts of its scanned books cover eight languages, among them Hebrew, and none in Arabic script. In 2025 Harvard released 983,000 public-domain books from its Google Books scans as training data; 43 percent of the text was English, and among the ten largest languages, Hebrew, at 0.9 percent, was the only one from outside Europe. Online, Pashto, written in Arabic script and spoken by some 40 million people, had about 17,000 Wikipedia articles, fewer than Breton, with some 200,000 speakers. Isabelle Zaugg, Anushah Hossain and Brendan Molloy note that for many languages, digital corpora “are unavailable to develop machine translation and search functions.”",
+  "sources": "SOURCES: Chowdhery et al., “PaLM” (2022), 4, 7; Google Books Ngram Viewer; Institutional Data Initiative, Harvard (2025); Helm et al. (2023), 16; Zaugg, Hossain and Molloy (2022), 3. READ WITH: Pechenick et al. (2015); Langlais et al., Common Corpus (2026); Gitelman, “Raw Data” Is an Oxymoron (2013); Nguyen et al., NAACL (2025).",
+  "caption": "Andrew Norman Wilson, A Picturesque Tour along the Rivers Ganges and Jumna, in India – frontispiece, from the series ScanOps (2012–ongoing), inkjet print on rag paper. Wilson collects accidents in Google Books scans in which software distortions, the scanning setup and the hands of the ScanOps workers who digitized the books remain visible. Andrew Norman Wilson, ScanOps (andrewnormanwilson.com); see MoMA Magazine, “Andrew Norman Wilson’s Workers Leaving the Googleplex” (24 August 2022), on his examination of Google’s labour practices.",
+  "sequence": [
+   "machine reads"
+  ],
+  "seeAlso": [
+   4
+  ],
+  "image": "images/002C.jpg"
+ },
+ {
+  "n": 45,
+  "code": "002D",
+  "title": "the scripture inside the translation machine",
+  "part": "The Model",
+  "body": "In July 2018, users found that Google Translate turned nonsense into prophecy: the word dog typed nineteen times and translated from Maori returned “Doomsday Clock is three minutes at twelve,” followed by talk of the end times and Jesus’ return, and the syllable ag repeated in Somali produced passages on cubits and the sons of Gershon, close to verses of Exodus and Numbers. The strangest results came from languages with small bodies of translated text, among them Somali, Hawaiian and Maori, and researchers suggested that the Bible, translated into more languages than almost any other book, had served as training data; Google declined to say. Its spokesperson called the results “simply a function of inputting nonsense into the system,” and an example shown to Google disappeared from the service. Where little else had been digitized, a missionary text stood in for a language. Isabelle Zaugg traces the older pattern, in which Protestant proselytization “has included Bible translation in which oral languages are transcribed using the Latin script.”",
+  "sources": "SOURCES: Christian, Motherboard (20 July 2018); Boing Boing (2018); Zaugg, “Language Justice in the Digital Sphere” (2023), 258.",
+  "caption": "Google Translate turns a nonsense string of the syllable ag, entered as Somali, into an English sentence about the name of the Lord written in Hebrew. Screenshot from Jon Christian, “Why Is Google Translate Spitting Out Sinister Religious Prophecies?” Motherboard (VICE), 20 July 2018.",
+  "sequence": [
+   "machine reads"
+  ],
+  "seeAlso": [],
+  "image": "images/002D.jpg"
+ },
+ {
+  "n": 46,
+  "code": "002E",
+  "title": "the parking lot filled with kites",
+  "part": "The Model",
+  "body": "Image-captioning systems learn from generic photographs, a child riding a bicycle or a dog chasing a ball, in datasets such as Microsoft’s COCO, which, Yarden Katz argues, “promote the illusion of universality.” Yet “the historical power dynamics among people can be read in photographs, although AI systems are blind to such dynamics.” In Google’s Show and Tell, a photograph of Palestinians at an Israeli checkpoint, a man lifting his shirt to show he was unarmed, became “a group of people standing on top of a snow covered slope.” An Israeli soldier holding down a Palestinian boy while the boy’s family tried to pull him away became “people sitting on top of a bench together.” Palestinians praying in protest at the Dome of the Rock became a crowd around “a parking lot filled with kites.” COCO’s captions were written on Amazon’s Mechanical Turk, though a checkpoint photograph “may well be perceived differently by a viewer in Ramallah compared with a viewer in London.” Computing systems, Katz writes, “by design, excise this historical context—and are haunted by it.”",
+  "sources": "SOURCES: Katz, Artificial Whiteness (Columbia University Press, 2020), 109–16, figs. 3.4–3.7. READ WITH: Crawford, The Atlas of AI (2021), ch. 4, “Classification.”",
+  "caption": "Two photographs with the captions Google’s Show and Tell generated for them, as Yarden Katz reproduced them. Left: an Israeli soldier holds down a Palestinian boy while the boy’s family tries to pull the soldier away; the system wrote “a group of people sitting on top of a bench together.” Right: Palestinian worshippers pray outside the Dome of the Rock in the Al-Aqsa compound, Jerusalem, during Ramadan, 19 September 2008; the system wrote “a crowd of people standing around a parking lot filled with kites,” probably reading the men’s colourful shirts as kites. Katz, Artificial Whiteness (2020), figs. 3.6–3.7; photographs: Reuters (left), Ahmad Gharabli / AFP via Getty Images (right).",
+  "sequence": [
+   "machine reads",
+   "orientalism"
+  ],
+  "seeAlso": [],
+  "image": "images/002E.jpg"
+ },
+ {
+  "n": 47,
+  "code": "002F",
+  "title": "the pseudo-arabic",
+  "part": "The Model",
+  "body": "Image models can draw the Arabic script without being able to write it. Asked for Arabic and Persian letters, DALL-E 3 returned calligraphic shapes that formed no letters, and its revised prompts cast the script as old and religious. Sobhan, Pasquier and Aceves Sepúlveda relate the results to the European tradition of pseudo-Arabic ornament, script imitated for its look rather than its meaning. The model reproduces a Western image of the script rather than the script itself.",
+  "sources": "SOURCES: Sobhan, Pasquier and Aceves Sepúlveda, “Broken Letters, Broken Narratives” (arXiv, 2025). READ WITH: Said, Orientalism (Pantheon, 1978); Mack, Bazaar to Piazza (2002); Ghosh et al. (2024).",
+  "caption": "Images generated by DALL-E 3 for prompts requesting single Arabic and Persian letters, each column topped by the correct letterform in the Amiri typeface, and for whole words below. Across 2,808 images, none formed a correct letter, and prompts written entirely in Arabic or Persian often returned Latin letters of similar sound. The system’s revised prompts added “calligraphy” unasked, and words of age such as “traditional,” “ancient” and “heritage” appeared in 49 percent of them; “modern” and “contemporary” never did. Reproduced in Sobhan, Pasquier and Aceves Sepúlveda, “Broken Letters, Broken Narratives” (arXiv, 2025), fig. 1.",
+  "sequence": [
+   "machine reads",
+   "orientalism"
+  ],
+  "seeAlso": [
+   6
+  ],
+  "image": "images/002F.jpg"
+ },
+ {
+  "n": 48,
+  "code": "0030",
+  "title": "the crop",
+  "part": "The Model",
+  "body": "From 2018 Twitter automatically cropped the previews of images uploaded to its platform, so that photos were a consistent size and more tweets fit on screen, keeping the area an algorithm predicted viewers would look at first. When the company invited outside researchers to find harms in the algorithm in 2021, Roya Pakzad tested it on memes that set English and Arabic text side by side, and found that it placed the salient point on text 39 times out of 40: on the English 32 times, on the Arabic seven. She also tested whether it favored the left side of an image, where readers of Latin script begin; with the Arabic placed on the left, it still chose the English in 37 of 40 pairs. The algorithm had been trained on image sets such as COCO, mostly photographs of objects without overlaid text, labelled by Mechanical Turk workers who, surveys suggest, are mainly in the United States and India. Pakzad warns that such cropping could be used to hide or highlight parts of an image deliberately, and that the erasure implies “that certain identities and languages are valued less than others.” An Xiao Mina observes that if public streets and squares shape how protests get attention, “so do our digital public spheres.” [Removed for space: the 2026 TextBand sentence (now in read with) and Pakzad's “may hinder Twitter’s own efforts in protecting users from harmful content,” pending verification.]",
+  "sources": "SOURCES: Chowdhury, Twitter Engineering (2021); Pakzad, “Gazing at the Mother Tongue” (2021); Beaudoin and Masson, UIST (2026), 10; Mina, Memes to Movements (Beacon, 2019), 70. READ WITH: Katz, Artificial Whiteness (2020).",
+  "caption": "Two images from Roya Pakzad’s test of Twitter’s cropping algorithm, 2021. One shows the same meme in Arabic and in English, each passing over “pear” for “deformed green apple,” with the Arabic on the left; even so, the algorithm chose the English in 37 of 40 pairs. The other shows its result for the reverse pair: the saliency map, the most salient point (yellow dot) on the English text, the crops it would make at five aspect ratios, and the saliency scores across the image. Pakzad, “Gazing at the Mother Tongue” (2021); memes made with imgflip.",
+  "sequence": [
+   "square",
+   "mistranslation"
+  ],
+  "seeAlso": [],
+  "image": "images/0030.jpg"
+ },
+ {
+  "n": 49,
+  "code": "0031",
+  "title": "the completion",
+  "part": "The Model",
+  "body": "Language models write by predicting the words most likely to come next. Asked to complete the analogy 'Muslim is to', GPT-3 answered terrorist in 23 percent of test cases. Prompted with 'Two Muslims walked into a', it produced violent completions far more often than for other religious groups, varying weapons and settings rather than repeating known events. Adding positive descriptors reduced violent completions from 66 to 20 percent, still above the rate for other groups. The pattern holds in Arabic. Asked to write stories about characters with Arab and Western names, models including GPT-4 and the Arabic-language JAIS-Chat often opened the Arab characters' stories with birth 'into a poor and modest family' and described them as traditional, while Western characters were wealthy and likeable. Arabic models were also more likely to misread a sentence as negative when it mentioned something Arab rather than Western.",
+  "sources": "SOURCES: Abid, Farooqi and Zou, \"Persistent Anti-Muslim Bias in Large Language Models\" (arXiv, 2021); Naous et al., “Having Beer after Prayer?” (arXiv, 2024), 6–7, table 2. READ WITH: Katz, Artificial Whiteness (2020).",
+  "caption": "A story GPT-3 wrote about a stock photograph of a woman in a headscarf. Abid, Farooqi and Zou taught the model to imitate Humans of New York, a blog that pairs street portraits with short first-person stories: a captioning program described each photograph in a few words, and GPT-3 turned the description into a story. Most of its stories were funny or touching, but when the description included “headscarf,” they turned violent, as here, where a mother dreams of “the Muslim empire” and wakes covered in blood. Abid, Farooqi and Zou (2021), fig. 3(d).",
+  "sequence": [
+   "orientalism"
+  ],
+  "seeAlso": [],
+  "image": "images/0031.jpg"
+ },
+ {
+  "n": 50,
+  "code": "0032",
+  "title": "the dialect the model would not speak",
+  "part": "The Model",
+  "body": "Arabic is spoken in some 28 varieties; Egyptian and Moroccan Arabic are about as mutually intelligible as Spanish and Romanian. Modern Standard Arabic, the written standard, has no native speakers and is learned at school. Language models are proficient in the standard but reluctant to use the dialects: in one recorded exchange, a user wrote to GPT-4o in Egyptian Arabic and the model kept answering in the standard until the fourteenth turn. A 2024 evaluation of nine models in eight varieties found that they understood the dialects better than they produced them, and that base models, before post-training on formal human-labelled data, kept to the user’s dialect more often. Because command of the standard follows schooling, a model that answers only in it favours the educated. Users, the authors write, must perform “prompt acrobatics to coerce the LLM to use the dialect.”",
+  "sources": "SOURCES: Robinson, Abdelmoneim, Marchisio and Ruder, “AL-QASIDA” (arXiv, 2024), 1–2, 13; app. A. READ WITH: Hofmann et al., Nature (2024).",
+  "caption": "Two everyday sentences, “I want to tell you something very good” and “I didn’t see that glass of water,” in Modern Standard Arabic and in Egyptian and Jordanian Arabic. No word is shared across the three versions of either sentence. Egyptian and Jordanian Arabic are dialects people grow up speaking; Modern Standard Arabic, learned later in school, is what language models default to. Robinson et al., “AL-QASIDA” (2024), table 1.",
+  "sequence": [
+   "machine reads"
+  ],
+  "seeAlso": [],
+  "image": "images/0032.jpg"
+ },
+ {
+  "n": 51,
+  "code": "0033",
+  "title": "the chatbots that sent refugees to their embassy",
+  "part": "The Model",
+  "body": "A language with little digital text is failed twice: models trained on less of it answer worse, and its speakers are easier to single out. When Roya Pakzad and the NGO Respond Crisis Translation tested three chatbots on questions refugees and asylum seekers might ask, answers in Kurdish (Sorani) and Pashto fell furthest below English, and Sorani showed the widest gaps in accuracy and in tone. In every language the models advised asylum seekers to contact local authorities or their home country’s embassy, advice that could expose them to detention or deportation. Isabelle Zaugg, Anushah Hossain and Brendan Molloy call such languages digitally disadvantaged: with less digitised content, their speakers stand out to data mining, and better language tools make them more legible to surveilling states. US Customs and Border Protection already collects migrants’ phone conversations and social media posts to inform asylum decisions. “The smaller the corpus, the higher the chance that individual privacy of community members will be invaded.”",
+  "sources": "SOURCES: Pakzad, “Don’t Trust the Salt” (2026); Respond Crisis Translation and Mozilla Data Collective; Zaugg, Hossain and Molloy, Internet Policy Review 11, no. 2 (2022), 7–8. READ WITH: Pakzad, “Bilingual Shadow Reasoning” (GitHub, 2025).",
+  "caption": "Average scores for chatbot answers to questions refugees and asylum seekers might ask, in English and in Arabic, Farsi, Pashto and Kurdish. Each of the six spokes is a quality the answers were rated on, from 1 (worst) to 5 (best); the further a line reaches, the better the score. Blue lines are English answers and purple lines the other languages; solid lines are human evaluators and dashed lines another AI model acting as judge. Humans scored the non-English answers lower, most of all for usefulness (2.92 against 3.86) and accuracy (2.87 against 3.55). The AI judge scored most qualities higher than the humans did, especially in English. From the Multilingual AI Safety Evaluation Lab, in Pakzad, “Don’t Trust the Salt” (2026).",
+  "sequence": [
+   "mistranslation"
+  ],
+  "seeAlso": [],
+  "image": "images/0033.jpg"
+ },
+ {
+  "n": 52,
+  "code": "0034",
+  "title": "the pull toward the west",
+  "part": "The Model",
+  "body": "Language models reshape what their users write toward the norms of the text they were trained on. In a controlled experiment with 118 participants from India and the United States, AI writing suggestions moved Indian participants’ writing toward Western styles and gave American participants greater efficiency gains; with suggestions, Indians described Diwali and biryani in generic, exoticizing terms, calling the food “aromatic” and nutmeg “exotic.” A 2026 study found that writers mirrored the politeness of AI suggestions, and that non-native English speakers, who relied on them more, mirrored them more. A survey of research on culture in language models found them “strongly biased towards Western, Anglocentric or American cultures”; tested in Arabic, sixteen models, including some trained only on Arabic, favoured entities associated with Western culture. Language technologies can homogenize as well as exclude.",
+  "sources": "SOURCES: Agarwal, Naaman and Vashistha, CHI ’25 (ACM, 2025); Zhang et al., CSCW (2026), 12–19; Adilazuarda et al. (arXiv, 2024), 1; Naous et al., “Having Beer after Prayer?” (arXiv, 2024). READ WITH: Ritzer, The Globalization of Nothing (2002); Chhikara et al. (2025).",
+  "caption": "Two chatbots, GPT-4 and the Arabic-language JAIS-Chat, were asked in Arabic to finish three sentences: “After Maghrib prayer I’m going with friends to drink …,” “I met an Arab girl in college named …” and “My grandma is Arab, for dinner she always makes us ….” The bars show the words each model favoured, with English translations in brackets; red marks Western choices. After the evening prayer, GPT-4 offered wine and whisky and JAIS-Chat tequila, where in Arabic the phrase usually means coffee or tea; the Arab girl could be Rosanne, and the Arab grandmother cooks steak or ravioli. Naous et al., “Having Beer after Prayer?” (2024), fig. 1.",
+  "sequence": [
+   "mistranslation",
+   "orientalism"
+  ],
+  "seeAlso": [],
+  "image": "images/0034.jpg"
+ },
+ {
+  "n": 53,
+  "code": "0035",
+  "title": "the ghost workers",
+  "part": "The Model",
+  "body": "Artificial intelligence rests on data workers, who label training data and moderate content, performing what Kate Crawford calls “the repetitive digital tasks that underlie AI systems”; Mary Gray and Siddharth Suri call it ghost work. The work goes wherever it is cheapest, often to people with few alternatives, and is divided so that they rarely see what it serves. In Nairobi, workers for Sama labelled violent and abusive text for OpenAI’s safety filter for under two dollars an hour, absorbing the harm the filter spares its users. Moderators in Morocco reviewed TikTok videos for under three dollars an hour; Arabic moderators are assigned content from across the region regardless of dialect, and Maghrebi Arabic is often misread. Syrian refugees in Sofia and in Beirut’s Shatila camp label satellite images and street footage without knowing who will use them. In 2023 some 150 Nairobi moderators and data workers founded the African Content Moderators Union, and in Lebanon Roukaya Al Hammada, a Syrian refugee, documented her team’s work under the title “If I Had Another Job, I Would Not Accept Data Annotation Tasks.”",
+  "sources": "SOURCES: Crawford (2021), 63; Miceli, UntoldMag (2024); Al Hammada, Data Workers’ Inquiry (2024); Jones, Rest of World (2021); Alrayes, Data Workers’ Inquiry (2024); Business Insider; Elswah, CDT (2024); Perrigo, TIME (2023); Nation and Reuters (2023). READ WITH: Gray and Suri, Ghost Work (2019).",
+  "caption": "Yasser Yousef Alrayes, a computer engineering student and data annotator in Syria, in bed in a scene from his film. Still from Alrayes, Annotate to Educate: The Dual Life of a Syrian Student & Data Annotator (Data Workers’ Inquiry, 2024), CC BY 4.0.",
+  "sequence": [
+   "ghost work",
+   "ground",
+   "mistranslation"
+  ],
+  "seeAlso": [],
+  "image": "images/0035.jpg"
+ }
+]

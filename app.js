@@ -1,0 +1,137 @@
+/* The Script in the Machine: interactive index.
+   States: neutral grid; a sequence flashes every 5 seconds; hovering a square opens its card;
+   hovering the card image fills the panel; a sequence (from the footer or the card) shows its path. */
+(async function () {
+  const ORDER = ['hand', 'long term', 'chronology', 'orientalism', 'standard', 'name', 'commons', 'gap',
+    'machine reads', 'workaround', 'ghost work', 'mistranslation', 'square', 'dissent', 'ground'];
+  const FLASH_EVERY = 5000, FLASH_FOR = 2200;
+  const cards = await (await fetch('data/cards.json')).json();
+  const byN = new Map(cards.map(c => [c.n, c]));
+  const $ = s => document.querySelector(s);
+  const grid = $('#grid'), intro = $('#intro'), cardEl = $('#card'), keywords = $('#keywords');
+  const code = n => n.toString(16).toUpperCase().padStart(4, '0');
+
+  /* ---------- size the board to the window ---------- */
+  function fit() {
+    const W = window.innerWidth, H = window.innerHeight;
+    let cell = W < 900 ? Math.floor(W / 7) : Math.min(108, (W - 32) / 16, (H - 32) / (8 + 60 / 108));
+    document.documentElement.style.setProperty('--cell', Math.max(48, cell) + 'px');
+  }
+  fit(); addEventListener('resize', fit);
+
+  /* ---------- title letters ---------- */
+  const tg = $('#title-grid');
+  ['THE', 'SCRIPT', 'IN', 'THE', 'MACHINE'].forEach(w => {
+    for (let i = 0; i < 7; i++) { const s = document.createElement('span'); s.textContent = w[i] || ''; s.setAttribute('aria-hidden', 'true'); tg.append(s); }
+  });
+
+  /* ---------- squares: 9 x 8, 18 left empty, the last holds [ ] ---------- */
+  const SLOTS = 72, nBlank = SLOTS - 1 - cards.length;
+  const blanks = new Set(); for (let k = 0; k < nBlank; k++) blanks.add(Math.round(1 + k * (SLOTS - 3) / (nBlank - 1)));
+  const squares = new Map(); let n = 1;
+  for (let i = 0; i < SLOTS; i++) {
+    let el;
+    if (i === SLOTS - 1) { el = document.createElement('div'); el.className = 'sq bracket'; el.textContent = '[ ]'; el.setAttribute('aria-hidden', 'true'); }
+    else if (blanks.has(i) || n > cards.length) { el = document.createElement('div'); el.className = 'sq'; }
+    else {
+      const c = byN.get(n);
+      el = document.createElement('button'); el.className = 'sq'; el.dataset.n = n;
+      el.setAttribute('aria-label', 'U+' + c.code + ', ' + c.title);
+      el.textContent = 'U+' + c.code;
+      if (c.image) { const img = new Image(); img.alt = ''; img.loading = 'lazy'; img.src = c.image; img.onerror = () => { img.remove(); el.classList.remove('has-img'); el.classList.add('noimg'); }; el.append(img); el.classList.add('has-img'); }
+      else el.classList.add('noimg');
+      squares.set(n, el); n++;
+    }
+    grid.append(el);
+  }
+
+  /* ---------- footer keywords ---------- */
+  ORDER.forEach(k => { const b = document.createElement('button'); b.textContent = k; b.dataset.seq = k; keywords.append(b); });
+
+  /* ---------- state ---------- */
+  const st = { hover: null, locked: null, zoom: false, seqPreview: null, seqLocked: null, flash: null };
+  const shownCard = () => st.hover || st.locked;
+  const activeSeq = () => st.seqPreview || st.seqLocked || (shownCard() ? null : st.flash);
+
+  function render() {
+    const cur = shownCard(), seq = activeSeq();
+    for (const [num, el] of squares) {
+      const inSeq = seq && byN.get(num).sequence.includes(seq);
+      el.classList.toggle('show', !!inSeq || num === cur);
+      el.classList.toggle('dim', !!seq && !inSeq && num !== cur);
+      el.classList.toggle('current', num === cur && !el.classList.contains('has-img'));
+    }
+    for (const b of keywords.children) b.classList.toggle('on', b.dataset.seq === seq);
+    if (cur) { intro.hidden = true; cardEl.hidden = false; if (cardEl.dataset.n !== String(cur)) drawCard(byN.get(cur)); cardEl.classList.toggle('zoom', st.zoom); markCardSeq(seq); }
+    else { intro.hidden = false; cardEl.hidden = true; cardEl.dataset.n = ''; }
+  }
+
+  const esc = s => s.replace(/[&<>"]/g, ch => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch]));
+  const arrow = dir => `<svg viewBox="0 0 24 16" aria-hidden="true"><path d="${dir > 0 ? 'M3 8h17M14 2l6 6-6 6' : 'M21 8H4M10 2 4 8l6 6'}"/></svg>`;
+  function drawCard(c) {
+    cardEl.dataset.n = c.n;
+    const next = c.n % cards.length + 1;
+    const tofu = c.code.slice(0, 2) + '<br>' + c.code.slice(2);
+    cardEl.innerHTML = `
+      <button class="close" data-close>Close card</button>
+      <figure class="media" tabindex="0" aria-label="Enlarge image">${c.image ? `<img src="${c.image}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'nocode',textContent:'U+${c.code}'}))">` : `<div class="nocode">U+${c.code}</div>`}</figure>
+      <p class="caption">${esc(c.caption || '')}</p>
+      <div class="main">
+        <header><h2>${esc(c.title)}</h2><div class="tofu" aria-hidden="true">${tofu}</div></header>
+        <p class="body">${esc(c.body)}</p>
+      </div>
+      <div class="meta">
+        <div><h3>SEQUENCE</h3><div class="val">${c.sequence.map(s => `<button class="link" data-seq="${s}">${s}</button>`).join(', ') || '—'}</div></div>
+        <div><h3>SEE ALSO</h3><div class="val">${c.seeAlso.map(s => `<button class="link" data-go="${s}">${code(s)}</button>`).join(' ') || '—'}</div></div>
+        <div><h3>NEXT</h3><div class="val"><button class="link" data-go="${next}">${code(next)}</button></div></div>
+        <div class="arrows"><button class="arrow" data-step="-1" aria-label="Previous card">${arrow(-1)}</button><button class="arrow" data-step="1" aria-label="Next card">${arrow(1)}</button></div>
+      </div>
+      <p class="sources">${esc(c.sources || '')}</p>`;
+    cardEl.setAttribute('aria-label', 'Card ' + c.code + ', ' + c.title);
+  }
+  function markCardSeq(seq) { cardEl.querySelectorAll('[data-seq]').forEach(b => b.classList.toggle('on', b.dataset.seq === seq)); }
+
+  /* ---------- interactions ---------- */
+  grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; st.zoom = false; render(); } });
+  grid.addEventListener('pointerleave', () => { st.hover = null; render(); });
+  grid.addEventListener('focusin', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; render(); } });
+  grid.addEventListener('focusout', () => { st.hover = null; render(); });
+  grid.addEventListener('click', e => {
+    const sq = e.target.closest('.sq[data-n]'); if (!sq) return;
+    const num = +sq.dataset.n; st.locked = st.locked === num ? null : num; st.zoom = false; render();
+  });
+
+  cardEl.addEventListener('pointerover', e => { if (e.target.closest('.media')) { st.zoom = true; render(); } });
+  cardEl.addEventListener('pointerout', e => { const m = e.target.closest('.media'); if (m && !m.contains(e.relatedTarget)) { st.zoom = false; render(); } });
+  cardEl.addEventListener('click', e => {
+    const t = e.target.closest('button, .media'); if (!t) return;
+    if (t.matches('.media')) { st.zoom = !st.zoom; }
+    else if (t.dataset.seq) { st.seqLocked = st.seqLocked === t.dataset.seq ? null : t.dataset.seq; }
+    else if (t.dataset.go) { st.locked = +t.dataset.go; st.hover = null; st.zoom = false; }
+    else if (t.dataset.step) { const cur = shownCard(); st.locked = ((cur - 1 + +t.dataset.step + cards.length) % cards.length) + 1; st.hover = null; st.zoom = false; }
+    else if ('close' in t.dataset) { st.locked = null; st.hover = null; }
+    render();
+  });
+
+  keywords.addEventListener('pointerover', e => { const b = e.target.closest('button'); if (b) { st.seqPreview = b.dataset.seq; render(); } });
+  keywords.addEventListener('pointerleave', () => { st.seqPreview = null; render(); });
+  keywords.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; st.seqLocked = st.seqLocked === b.dataset.seq ? null : b.dataset.seq; render(); });
+
+  addEventListener('keydown', e => {
+    if (e.key === 'Escape') { st.locked = null; st.hover = null; st.seqLocked = null; st.zoom = false; render(); }
+    if (shownCard() && (e.key === 'ArrowRight' || e.key === 'ArrowLeft')) {
+      const d = e.key === 'ArrowRight' ? 1 : -1; st.locked = ((shownCard() - 1 + d + cards.length) % cards.length) + 1; st.hover = null; render();
+    }
+  });
+
+  /* ---------- the flash: one sequence every 5 seconds while the page is idle ---------- */
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let fi = 0;
+  if (!reduce) setInterval(() => {
+    if (st.hover || st.locked || st.seqPreview || st.seqLocked || document.hidden) return;
+    st.flash = ORDER[fi++ % ORDER.length]; render();
+    setTimeout(() => { st.flash = null; render(); }, FLASH_FOR);
+  }, FLASH_EVERY);
+
+  render();
+})();
