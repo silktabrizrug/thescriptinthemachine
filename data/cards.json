@@ -238,7 +238,7 @@
  {
   "n": 16,
   "code": "0010",
-  "title": "the unicode",
+  "title": "the unicode characters",
   "part": "The Logic",
   "body": "Unicode assigns each character a number, or code point, such as U+0627 for alif (ا), so that text can be exchanged between systems. First published in 1991, it encodes abstract characters rather than visible shapes, leaving the joining and positional forms of Arabic to the fonts and shaping software of each device. Like other classification systems, the standard is ordinarily invisible; it becomes apparent when a character or script is missing. Admission to the standard requires documentary evidence of a script's use, and conflict can destroy that evidence: the written record of the Kpelle script was largely lost in Liberia's civil wars.",
   "sources": "SOURCES: The Unicode Consortium, The Unicode Standard; Ellsworth, InfoWorld (1991); Bowker and Star (1999), 2–5; Anderson, \"Digital Vitality for Linguistic Diversity\" (2023), 227, 230. READ WITH: Bowker and Star, Sorting Things Out (MIT Press, 1999).",
@@ -357,7 +357,7 @@
   "seeAlso": [
    12
   ],
-  "image": null
+  "image": "images/0017.jpg"
  },
  {
   "n": 24,
