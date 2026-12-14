@@ -100,7 +100,7 @@
   function markCardSeq(seq) { cardEl.querySelectorAll('[data-seq]').forEach(b => b.classList.toggle('on', b.dataset.seq === seq)); }
 
   /* ---------- interactions ---------- */
-  grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq[data-n]'); if (sq) { st.hover = +sq.dataset.n; st.zoom = false; render(); } });
+  grid.addEventListener('pointerover', e => { const sq = e.target.closest('.sq'); if (!sq) return; if (sq.dataset.n) { st.hover = +sq.dataset.n; st.zoom = false; render(); } else if (shownCard() || st.seqFromCard) toNeutral(); });
   // Leaving the square and the card together returns the board to neutral; moving from the square into its card keeps it open.
   const toNeutral = () => { st.hover = null; st.locked = null; st.zoom = false; if (st.seqFromCard) { st.seqLocked = null; st.seqFromCard = false; } render(); };
   grid.addEventListener('pointerleave', e => {
